@@ -1,0 +1,244 @@
+{
+  "run_id": "599e8d57-e648-46c6-88d0-38eb554475a1",
+  "date": "2026-11-29",
+  "started_at": "2026-11-29T00:03:15.529Z",
+  "articles_ingested": 69,
+  "articles_skipped_evaluated": 14,
+  "articles_scored": 8,
+  "articles_selected": 8,
+  "articles_by_purpose": {
+    "💼 ビジネス動向": 1,
+    "🔬 AI・LLM 研究": 2,
+    "🛠️ 開発ツール・IDE統合": 1,
+    "🌍 政治・地政学": 1
+  },
+  "llm_calls": [
+    {
+      "phase": "triage",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4564,
+      "output_tokens": 2357,
+      "latency_ms": 4626,
+      "estimated_cost_usd": 0.007262
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1956,
+      "output_tokens": 226,
+      "latency_ms": 1264,
+      "estimated_cost_usd": 0.001152
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 2703,
+      "output_tokens": 240,
+      "latency_ms": 1022,
+      "estimated_cost_usd": 0.001411
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 732,
+      "output_tokens": 149,
+      "latency_ms": 792,
+      "estimated_cost_usd": 0.000592
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 2704,
+      "output_tokens": 261,
+      "latency_ms": 1342,
+      "estimated_cost_usd": 0.001464
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 2711,
+      "output_tokens": 201,
+      "latency_ms": 1205,
+      "estimated_cost_usd": 0.001316
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 395,
+      "output_tokens": 94,
+      "latency_ms": 620,
+      "estimated_cost_usd": 0.000354
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 374,
+      "output_tokens": 87,
+      "latency_ms": 676,
+      "estimated_cost_usd": 0.00033
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 376,
+      "output_tokens": 83,
+      "latency_ms": 670,
+      "estimated_cost_usd": 0.00032
+    },
+    {
+      "phase": "reduce",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 1674,
+      "output_tokens": 2135,
+      "latency_ms": 43315,
+      "estimated_cost_usd": 0.009262
+    }
+  ],
+  "total_tokens": {
+    "input": 18189,
+    "output": 5833
+  },
+  "total_cost_usd": 0.023463,
+  "errors": [
+    "Source \"VentureBeat\": Failed to fetch RSS feed [VentureBeat]: Status code 429",
+    "Source \"Newsweek World\": Failed to fetch RSS feed [Newsweek World]: Status code 406",
+    "Map failed for https://www.forbes.com/sites/paulbaier/2026/11/28/in-rural-ohio-an-ai-apprenticeship-aims-to-unlock-overlooked-talent/: Map response contained no usable facts",
+    "Map failed for https://www.forbes.com/sites/paulmonckton/2026/11/28/google-ai-pro-black-friday-deal/: Map response contained no usable facts",
+    "Map failed for https://www.forbes.com/sites/joemckendrick/2026/11/28/ai-stirs-up-demand-for-the-anti-leader/: Map response contained no usable facts"
+  ],
+  "sources_status": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "type": "rss",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "Bluesky AI Trends",
+      "type": "bluesky",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "X (旧Twitter) AI Trends via Grok",
+      "type": "xai_grok",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "X/Grok ingestion is disabled until it uses the x_search tool (generated post URLs cannot be verified)"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "type": "reddit",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "Reuters Technology",
+      "type": "rss",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "Ledge.ai (LEDGE)",
+      "type": "rss",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "Raindrop Inbox (手動クリップ)",
+      "type": "raindrop",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "RAINDROP_TEST_TOKEN not set"
+    },
+    {
+      "name": "arXiv AI Papers",
+      "type": "arxiv",
+      "status": "ok",
+      "article_count": 8,
+      "failure_streak": 0
+    },
+    {
+      "name": "Hacker News Top Stories",
+      "type": "hackernews",
+      "status": "ok",
+      "article_count": 15,
+      "failure_streak": 0
+    },
+    {
+      "name": "GitHub Trending (Python)",
+      "type": "github_trending",
+      "status": "ok",
+      "article_count": 7,
+      "failure_streak": 0
+    },
+    {
+      "name": "VentureBeat",
+      "type": "rss",
+      "status": "error",
+      "article_count": 0,
+      "failure_streak": 14,
+      "error_message": "Failed to fetch RSS feed [VentureBeat]: Status code 429"
+    },
+    {
+      "name": "Forbes Tech",
+      "type": "rss",
+      "status": "ok",
+      "article_count": 25,
+      "failure_streak": 0
+    },
+    {
+      "name": "Newsweek World",
+      "type": "rss",
+      "status": "error",
+      "article_count": 0,
+      "failure_streak": 14,
+      "error_message": "Failed to fetch RSS feed [Newsweek World]: Status code 406"
+    },
+    {
+      "name": "BBC News World",
+      "type": "rss",
+      "status": "ok",
+      "article_count": 26,
+      "failure_streak": 0
+    },
+    {
+      "name": "The Conversation Global",
+      "type": "rss",
+      "status": "ok",
+      "article_count": 2,
+      "failure_streak": 0
+    }
+  ],
+  "extraction": {
+    "attempted": 8,
+    "failed": 0,
+    "fallback": 0
+  },
+  "prompts": {
+    "triage": "triage_v1.md@e1c77255",
+    "map": "map_v1.md@4a8618b4",
+    "reduce": "reduce_ja_v1.md@417380db"
+  },
+  "triage": {
+    "status": "ok",
+    "candidates": 69,
+    "kept": 8,
+    "dropped_irrelevant": 61,
+    "dropped_duplicate": 0,
+    "dropped_over_limit": 0,
+    "batches": 1
+  },
+  "map_attempted": 8,
+  "map_succeeded": 5,
+  "quality_score": 100,
+  "run_status": "success",
+  "status_reasons": [],
+  "finished_at": "2026-11-29T00:09:22.198Z",
+  "duration_ms": 366669
+}
