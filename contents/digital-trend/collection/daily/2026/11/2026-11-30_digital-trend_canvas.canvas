@@ -1,0 +1,170 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-11-30 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n[TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)\n\n[出典リンク](https://arxiv.org/abs/2611.27425)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/Google|Google]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/Cohere|Cohere]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **1件**"
+    },
+    {
+      "id": "art_ai_research_81d62846",
+      "type": "text",
+      "x": 940,
+      "y": -320,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)**\n_Score: 80.95_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_business_257e9c65",
+      "type": "text",
+      "x": 940,
+      "y": -60,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/)**\n_Score: 70.75_"
+    },
+    {
+      "id": "art_business_d0a18d45",
+      "type": "text",
+      "x": 940,
+      "y": 40,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Google’s ‘Black Friday’ AI Deal Caught You Out? You Might Still Get 40% Off](https://www.forbes.com/sites/paulmonckton/2026/11/28/google-ai-pro-black-friday-deal/)**\n_Score: 50.7_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_geopolitics_f7b1e7dc",
+      "type": "text",
+      "x": 940,
+      "y": 200,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Malaysia’s Gas Dilemma Pits U.S. Allies Against U.S. AI Giants](https://www.forbes.com/sites/kensilverstein/2026/11/29/malaysias-gas-dilemma-pits-us-allies-against-us-ai-giants/)**\n_Score: 80.8_"
+    },
+    {
+      "id": "art_geopolitics_5c0d9891",
+      "type": "text",
+      "x": 940,
+      "y": 300,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china)**\n_Score: 80.75_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_e91e1cbc",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_d26570c3",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_145bc0d6",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_81d62846",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_b5d6e770",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_7ac15f14",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_257e9c65",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_cd5d2465",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_d0a18d45",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_c1f9359b",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_977200f9",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_f7b1e7dc",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c3ee4710",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_5c0d9891",
+      "toSide": "left"
+    }
+  ]
+}

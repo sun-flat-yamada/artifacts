@@ -1,0 +1,94 @@
+{
+  "title": "Daily Audio Briefing (2026-11-30)",
+  "date": "2026-11-30",
+  "language": "ja",
+  "turns": [
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "みなさんこんにちは！デジタル・トレンド・フローへようこそ。アナリストのケンタです。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "エンジニアのアオイです！本日2026-11-30の最新テクノロジー動向をコンパクトにお届けします。ケンタさん、今日のトップニュースは何でしょうか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "本日の最重要ニュースは、「TrojanMaxxing: One-shotting VLM backdoors with weight-space programming」です。 ビジョン・言語モデル（VLM）のセキュリティにおいて、トレーニング不要でバックドアを埋め込む新たな手法「TrojanMaxxing」が発表されました。本手法は、先進的なAIエージェント（Claude Opus 5."
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "技術的なポイントや進歩はどこにあるんでしょうか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "再学習コストを一切かけず、weight-space programmingの適用のみでVLMへバックドアを埋め込むことに成功。コンテンツモデレーションで93%〜100%、OCRで78%〜100%という高い攻撃成功率を実証。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "導入するうえで気をつけることはありますか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "オープンウェイトモデルの利便性（カスタマイズ性・コスト効率）を享受する一方で、モデルの重みに隠されたマルウェア的挙動やバックドアを検知・防御する手段が現在のところ極めて限定的である点。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "私たち開発者やエンジニアとしては、どう向き合うべきですか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "オープンウェイトのVLMを社内システムに導入する際は、ハッシュ値の検証だけでなく、モデルの重み空間に対するアノマリー検知や、入力感度テスト（レッドチーミング）を徹底するセキュリティプロセスの構築を急ぐこと。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "🔬 AI・LLM 研究の分野ではどんな動きがありましたか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "「TrojanMaxxing: One-shotting VLM backdoors with weight-space programming」です。Claude Opus 5.5などのAIエージェントを用いたweight-space programmingにより、トレーニング不要でVLMにバックドアを埋め込む手法が提案され、高い攻撃成功率を記録。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "ほかにはどうですか？ 💼 ビジネス動向の分野ではどんな動きがありましたか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "「Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege」です。著者らによる集団訴訟において、NVIDIAがシャドウライブラリからダウンロードした海賊版書籍をBitTorrent経由でシードし、さらにPDF抽出プロジェクトを通じてAdobeやCohereなどのビジネスパートナーと共有していたという疑惑で訴訟が進行中。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "ほかにはどうですか？ 🌍 政治・地政学の分野ではどんな動きがありましたか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "「Four federal cases trace $974M in Nvidia chips and servers to China」です。連邦検察が、規制対象であるNVIDIA製B200やH200チップを含む約9.74億ドル相当のハードウェアを中国へ不正に流出したとして11名を起訴。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "気になった方はぜひリンク元の一次情報もあわせてご覧くださいね！"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "それでは、また明日のデイリーブリーフィングでお会いしましょう。良い一日を！"
+    }
+  ],
+  "markdown": "# 🎙️ デイリーAIポッドキャスト (2026-11-30)\n**出演**: ケンタ（解説アナリスト）、アオイ（エンジニア） | **想定再生時間**: 約4分\n\n---\n\n**ケンタ**: みなさんこんにちは！デジタル・トレンド・フローへようこそ。アナリストのケンタです。\n\n**アオイ**: エンジニアのアオイです！本日2026-11-30の最新テクノロジー動向をコンパクトにお届けします。ケンタさん、今日のトップニュースは何でしょうか？\n\n**ケンタ**: 本日の最重要ニュースは、「TrojanMaxxing: One-shotting VLM backdoors with weight-space programming」です。 ビジョン・言語モデル（VLM）のセキュリティにおいて、トレーニング不要でバックドアを埋め込む新たな手法「TrojanMaxxing」が発表されました。本手法は、先進的なAIエージェント（Claude Opus 5.\n\n**アオイ**: 技術的なポイントや進歩はどこにあるんでしょうか？\n\n**ケンタ**: 再学習コストを一切かけず、weight-space programmingの適用のみでVLMへバックドアを埋め込むことに成功。コンテンツモデレーションで93%〜100%、OCRで78%〜100%という高い攻撃成功率を実証。\n\n**アオイ**: 導入するうえで気をつけることはありますか？\n\n**ケンタ**: オープンウェイトモデルの利便性（カスタマイズ性・コスト効率）を享受する一方で、モデルの重みに隠されたマルウェア的挙動やバックドアを検知・防御する手段が現在のところ極めて限定的である点。\n\n**アオイ**: 私たち開発者やエンジニアとしては、どう向き合うべきですか？\n\n**ケンタ**: オープンウェイトのVLMを社内システムに導入する際は、ハッシュ値の検証だけでなく、モデルの重み空間に対するアノマリー検知や、入力感度テスト（レッドチーミング）を徹底するセキュリティプロセスの構築を急ぐこと。\n\n**アオイ**: 🔬 AI・LLM 研究の分野ではどんな動きがありましたか？\n\n**ケンタ**: 「TrojanMaxxing: One-shotting VLM backdoors with weight-space programming」です。Claude Opus 5.5などのAIエージェントを用いたweight-space programmingにより、トレーニング不要でVLMにバックドアを埋め込む手法が提案され、高い攻撃成功率を記録。\n\n**アオイ**: ほかにはどうですか？ 💼 ビジネス動向の分野ではどんな動きがありましたか？\n\n**ケンタ**: 「Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege」です。著者らによる集団訴訟において、NVIDIAがシャドウライブラリからダウンロードした海賊版書籍をBitTorrent経由でシードし、さらにPDF抽出プロジェクトを通じてAdobeやCohereなどのビジネスパートナーと共有していたという疑惑で訴訟が進行中。\n\n**アオイ**: ほかにはどうですか？ 🌍 政治・地政学の分野ではどんな動きがありましたか？\n\n**ケンタ**: 「Four federal cases trace $974M in Nvidia chips and servers to China」です。連邦検察が、規制対象であるNVIDIA製B200やH200チップを含む約9.74億ドル相当のハードウェアを中国へ不正に流出したとして11名を起訴。\n\n**アオイ**: 気になった方はぜひリンク元の一次情報もあわせてご覧くださいね！\n\n**ケンタ**: それでは、また明日のデイリーブリーフィングでお会いしましょう。良い一日を！\n",
+  "estimatedDurationSec": 234
+}
