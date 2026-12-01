@@ -1,0 +1,272 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-01 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n[Nvidia's Huang faces national security questions from Congress over alleged China spy](https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo)\n\n[出典リンク](https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/NVIDIA|NVIDIA]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/attention|attention]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_1efa485b",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[When and Why Muon Wins: A Complexity-Theoretic Separation from SGD](https://arxiv.org/abs/2611.41906v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_ai_research_551955cd",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context](https://arxiv.org/abs/2611.41874v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_ai_research_0fb1e9fd",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)**\n_Score: 80.7_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **1件**"
+    },
+    {
+      "id": "art_ai_dev_tools_4472e720",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)**\n_Score: 70.85_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_business_fbd84bec",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[How gaming chip maker Nvidia became an AI giant worth trillions – in charts](https://www.bbc.co.uk/news/articles/cmlywr43871do)**\n_Score: 80.8_"
+    },
+    {
+      "id": "art_business_c23f4a8f",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)**\n_Score: 70.85_"
+    },
+    {
+      "id": "art_business_6c04f5d9",
+      "type": "text",
+      "x": 940,
+      "y": 270,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Cirrascale: An AI Cloud With Expertise In HW Diversity](https://www.forbes.com/sites/karlfreund/2026/11/30/cirrascale-an-ai-cloud-with-expertise-in-hw-diversity/)**\n_Score: 70.8_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_228a0d47",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Nvidia's Huang faces national security questions from Congress over alleged China spy ](https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo)**\n_Score: 90.8_"
+    },
+    {
+      "id": "art_geopolitics_0efeb963",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)**\n_Score: 80.7_"
+    },
+    {
+      "id": "art_geopolitics_72198624",
+      "type": "text",
+      "x": 940,
+      "y": 530,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)**\n_Score: 70.7_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_77e480df",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_e888594d",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_627c6c9b",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_1efa485b",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_d4c7097c",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_551955cd",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2fdc4a87",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_0fb1e9fd",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_b6044473",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_1b7d787d",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_4472e720",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_a1b5e26d",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_577d9bd3",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_fbd84bec",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_9157169c",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_c23f4a8f",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_a5bcc336",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_6c04f5d9",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_b566f7e4",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_056b89d0",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_228a0d47",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_0bd108da",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_0efeb963",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_346c37b8",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_72198624",
+      "toSide": "left"
+    }
+  ]
+}
