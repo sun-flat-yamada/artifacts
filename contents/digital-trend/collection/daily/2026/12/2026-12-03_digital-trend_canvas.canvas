@@ -1,0 +1,238 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-03 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n[Nvidia CEOジェンスン・フアン氏、初の米上院公聴会で証言 — 地政学的リスクとAIガバナンスの焦点に](https://www.bbc.co.uk/news/videos/c699ek1l3ge3o)\n\n[出典リンク](https://www.bbc.co.uk/news/videos/c699ek1l3ge3o)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/AWS|AWS]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_5b668d05",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Grounded Policy Learning for Computer Use Agents](https://arxiv.org/abs/2612.04357v1)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_ai_research_dcda1374",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_ai_research_e322e8aa",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Google Launches MedGemma 2, Its Most Advanced Healthcare Model Yet](https://www.forbes.com/sites/saibala/2026/12/03/google-launches-medgemma-2-its-most-advanced-healthcare-model-yet/)**\n_Score: 80.9_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **1件**"
+    },
+    {
+      "id": "art_ai_dev_tools_a6f925b4",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[AWS Warns Hackers Are Targeting MCP Servers With AI Agents](https://www.forbes.com/sites/timkeary/2026/12/03/aws-warns-hackers-are-targeting-mcp-servers-with-ai-agents/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **1件**"
+    },
+    {
+      "id": "art_business_0d575e20",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Huang's Nvidia comeback sends troubling message to women, tech leaders say](https://www.bbc.co.uk/news/articles/cr62pdz2d67eo)**\n_Score: 70.8_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_b7a59fd3",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Watch: Key moments from Jensen Huang’s first public US Senate hearing](https://www.bbc.co.uk/news/videos/c699ek1l3ge3o)**\n_Score: 90.95_"
+    },
+    {
+      "id": "art_geopolitics_0a6ee0ca",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)**\n_Score: 90.9_"
+    },
+    {
+      "id": "art_geopolitics_f5110580",
+      "type": "text",
+      "x": 940,
+      "y": 530,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[CISA Warns Of AI Agent Attacks On Government And Critical Infrastructure](https://www.forbes.com/sites/larsdaniel/2026/12/03/cisa-warns-of-ai-agent-attacks-on-government-critical-infrastructure/)**\n_Score: 80.9_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_78bb331e",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_20b312db",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_f0a921d9",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_5b668d05",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_7b7078c9",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_dcda1374",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_70eb3b37",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_e322e8aa",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_3b90a832",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_7c907c34",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_a6f925b4",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_71789f51",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_7b302677",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_0d575e20",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_4bc0f845",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_320a638a",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_b7a59fd3",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c15c5ad4",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_0a6ee0ca",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_372b5d0e",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_f5110580",
+      "toSide": "left"
+    }
+  ]
+}
