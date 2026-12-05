@@ -1,0 +1,276 @@
+{
+  "run_id": "796dda5f-070d-4936-b61d-3a77046ebcba",
+  "date": "2026-12-05",
+  "started_at": "2026-12-05T01:24:48.104Z",
+  "articles_ingested": 122,
+  "articles_skipped_evaluated": 1,
+  "articles_scored": 20,
+  "articles_selected": 12,
+  "articles_by_purpose": {
+    "🌍 政治・地政学": 2,
+    "🔬 AI・LLM 研究": 5,
+    "🛠️ 開発ツール・IDE統合": 1,
+    "💼 ビジネス動向": 1
+  },
+  "llm_calls": [
+    {
+      "phase": "triage",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8340,
+      "output_tokens": 6232,
+      "latency_ms": 15530,
+      "estimated_cost_usd": 0.018082
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 2295,
+      "output_tokens": 139,
+      "latency_ms": 8573,
+      "estimated_cost_usd": 0.001036
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1190,
+      "output_tokens": 240,
+      "latency_ms": 3530,
+      "estimated_cost_usd": 0.000957
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 864,
+      "output_tokens": 218,
+      "latency_ms": 3534,
+      "estimated_cost_usd": 0.000804
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 311,
+      "output_tokens": 150,
+      "latency_ms": 2492,
+      "estimated_cost_usd": 0.000468
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 391,
+      "output_tokens": 91,
+      "latency_ms": 3631,
+      "estimated_cost_usd": 0.000345
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 385,
+      "output_tokens": 89,
+      "latency_ms": 7252,
+      "estimated_cost_usd": 0.000338
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 816,
+      "output_tokens": 207,
+      "latency_ms": 1182,
+      "estimated_cost_usd": 0.000762
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 725,
+      "output_tokens": 189,
+      "latency_ms": 4253,
+      "estimated_cost_usd": 0.00069
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 697,
+      "output_tokens": 176,
+      "latency_ms": 3426,
+      "estimated_cost_usd": 0.000649
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 393,
+      "output_tokens": 93,
+      "latency_ms": 3896,
+      "estimated_cost_usd": 0.00035
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1740,
+      "output_tokens": 221,
+      "latency_ms": 3296,
+      "estimated_cost_usd": 0.001075
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 396,
+      "output_tokens": 134,
+      "latency_ms": 985,
+      "estimated_cost_usd": 0.000454
+    },
+    {
+      "phase": "reduce",
+      "model": "gemini-3.8-flash",
+      "input_tokens": 2146,
+      "output_tokens": 2305,
+      "latency_ms": 39801,
+      "estimated_cost_usd": 0.010253
+    }
+  ],
+  "total_tokens": {
+    "input": 20689,
+    "output": 10484
+  },
+  "total_cost_usd": 0.036263,
+  "errors": [
+    "Source \"VentureBeat\": Failed to fetch RSS feed [VentureBeat]: Status code 429",
+    "Source \"Newsweek World\": Failed to fetch RSS feed [Newsweek World]: Status code 406",
+    "Map failed for https://www.forbes.com/sites/ronschmelzer/2026/12/04/open-weight-models-from-amazon-and-salesforce-challenge-the-economics-of-ai/: Map response contained no usable facts",
+    "Map failed for https://www.forbes.com/sites/tiriasresearch/2026/12/04/nvidias-jensen-huang-and-americas-ai-supply-chain-paradox/: Map response contained no usable facts",
+    "Map failed for https://www.forbes.com/sites/timkeary/2026/12/04/how-perplexity-fought-off-an-ai-agent-attack-with-a-defensive-swarm/: Map response contained no usable facts"
+  ],
+  "sources_status": [
+    {
+      "name": "Hugging Face Daily Papers",
+      "type": "rss",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "Bluesky AI Trends",
+      "type": "bluesky",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "X (旧Twitter) AI Trends via Grok",
+      "type": "xai_grok",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "X/Grok ingestion is disabled until it uses the x_search tool (generated post URLs cannot be verified)"
+    },
+    {
+      "name": "Reddit r/LocalLLaMA",
+      "type": "reddit",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "Reuters Technology",
+      "type": "rss",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "Ledge.ai (LEDGE)",
+      "type": "rss",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "enabled: false in config.yml"
+    },
+    {
+      "name": "Raindrop Inbox (手動クリップ)",
+      "type": "raindrop",
+      "status": "disabled",
+      "article_count": 0,
+      "error_message": "RAINDROP_TEST_TOKEN not set"
+    },
+    {
+      "name": "arXiv AI Papers",
+      "type": "arxiv",
+      "status": "ok",
+      "article_count": 15,
+      "failure_streak": 0
+    },
+    {
+      "name": "Hacker News Top Stories",
+      "type": "hackernews",
+      "status": "ok",
+      "article_count": 20,
+      "failure_streak": 0
+    },
+    {
+      "name": "GitHub Trending (Python)",
+      "type": "github_trending",
+      "status": "ok",
+      "article_count": 10,
+      "failure_streak": 0
+    },
+    {
+      "name": "VentureBeat",
+      "type": "rss",
+      "status": "error",
+      "article_count": 0,
+      "failure_streak": 14,
+      "error_message": "Failed to fetch RSS feed [VentureBeat]: Status code 429"
+    },
+    {
+      "name": "Forbes Tech",
+      "type": "rss",
+      "status": "ok",
+      "article_count": 25,
+      "failure_streak": 0
+    },
+    {
+      "name": "Newsweek World",
+      "type": "rss",
+      "status": "error",
+      "article_count": 0,
+      "failure_streak": 14,
+      "error_message": "Failed to fetch RSS feed [Newsweek World]: Status code 406"
+    },
+    {
+      "name": "BBC News World",
+      "type": "rss",
+      "status": "ok",
+      "article_count": 35,
+      "failure_streak": 0
+    },
+    {
+      "name": "The Conversation Global",
+      "type": "rss",
+      "status": "ok",
+      "article_count": 18,
+      "failure_streak": 0
+    }
+  ],
+  "extraction": {
+    "attempted": 30,
+    "failed": 1,
+    "fallback": 5
+  },
+  "prompts": {
+    "triage": "triage_v1.md@e1c77255",
+    "map": "map_v1.md@4a8618b4",
+    "reduce": "reduce_ja_v1.md@417380db"
+  },
+  "triage": {
+    "status": "ok",
+    "candidates": 122,
+    "kept": 30,
+    "dropped_irrelevant": 75,
+    "dropped_duplicate": 1,
+    "dropped_over_limit": 16,
+    "batches": 1
+  },
+  "map_attempted": 12,
+  "map_succeeded": 9,
+  "quality_score": 98.42857142857143,
+  "run_status": "success",
+  "status_reasons": [],
+  "finished_at": "2026-12-05T01:30:02.969Z",
+  "duration_ms": 314865
+}
