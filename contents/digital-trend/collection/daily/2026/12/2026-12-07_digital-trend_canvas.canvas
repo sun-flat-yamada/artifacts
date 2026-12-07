@@ -1,0 +1,221 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-07 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nオープンソースモデル「Hy4」と「HyProver」、65年間未解決の数学難問を任意次元で完全解決\n\n[出典リンク](https://www.forbes.com/sites/geruiwang/2026/12/06/jensen-huangs-case-signals-a-global-race-for-ai-sovereignty/)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/Apple|Apple]]\n- [[Entities/Hugging Face|Hugging Face]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]\n- [[Technologies/chain-of-thought|chain-of-thought]]\n- [[Technologies/Docker|Docker]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_ai_research_2ef929f9",
+      "type": "text",
+      "x": 940,
+      "y": -320,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)**\n_Score: 70.85_"
+    },
+    {
+      "id": "art_ai_research_c7530334",
+      "type": "text",
+      "x": 940,
+      "y": -220,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)**\n_Score: 70.8_"
+    },
+    {
+      "id": "art_ai_research_d1a70a7f",
+      "type": "text",
+      "x": 940,
+      "y": -120,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)**\n_Score: 70.8_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_ai_dev_tools_0391de4b",
+      "type": "text",
+      "x": 940,
+      "y": -60,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[RinDig/icm-architect](https://github.com/RinDig/icm-architect)**\n_Score: 70.85_"
+    },
+    {
+      "id": "art_ai_dev_tools_f5dc4143",
+      "type": "text",
+      "x": 940,
+      "y": 40,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)**\n_Score: 70.85_"
+    },
+    {
+      "id": "art_ai_dev_tools_834ac800",
+      "type": "text",
+      "x": 940,
+      "y": 140,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[ml-explore/mlx-lm](https://github.com/ml-explore/mlx-lm)**\n_Score: 70.85_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_geopolitics_6e244357",
+      "type": "text",
+      "x": 940,
+      "y": 200,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Jensen Huang’s Case Signals A Global Race For AI Sovereignty](https://www.forbes.com/sites/geruiwang/2026/12/06/jensen-huangs-case-signals-a-global-race-for-ai-sovereignty/)**\n_Score: 80.75_"
+    },
+    {
+      "id": "art_geopolitics_c30fc8ce",
+      "type": "text",
+      "x": 940,
+      "y": 300,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Hamas military chief killed in overnight Gaza strike, says IDF](https://www.bbc.co.uk/news/videos/c9143m34epz2o)**\n_Score: 70.7_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_a4d0cac6",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_b19828bb",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_87ba90c7",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_2ef929f9",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_0107864b",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_c7530334",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_cbbe3e05",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_d1a70a7f",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_e11a25cd",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_93403a0a",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_0391de4b",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_bff0cef6",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_f5dc4143",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_70256706",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_834ac800",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_eaf5d009",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_3e59168b",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_6e244357",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_b2f4336e",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_c30fc8ce",
+      "toSide": "left"
+    }
+  ]
+}
