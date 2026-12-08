@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-08 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n[Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs](https://arxiv.org/abs/2612.10965v1)\n\n[出典リンク](https://arxiv.org/abs/2612.10965v1)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Google|Google]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/Tesla|Tesla]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_fbabbc73",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs](https://arxiv.org/abs/2612.10965v1)**\n_Score: 81_"
+    },
+    {
+      "id": "art_ai_research_90b8ef4b",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning](https://arxiv.org/abs/2612.10972v1)**\n_Score: 71_"
+    },
+    {
+      "id": "art_ai_research_40f046af",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[GUAVA: GUiding Adaptation to Virtually Any Modality](https://arxiv.org/abs/2612.10961v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_ai_dev_tools_2eb226ef",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[langbot-app/LangBot](https://github.com/langbot-app/LangBot)**\n_Score: 70.95_"
+    },
+    {
+      "id": "art_ai_dev_tools_16b7b1a8",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_0cfe7948",
+      "type": "text",
+      "x": 940,
+      "y": 10,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)**\n_Score: 60.75_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_business_5ef67854",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Elon Musk's Tesla and SpaceX call off talks over mega-merger](https://www.bbc.co.uk/news/articles/cmq5v9qpz638o)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_business_1017c4b7",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Intel’s New AI Strategy: Forget Training And  Focus On Inference](https://www.forbes.com/sites/karlfreund/2026/12/07/intels-new-ai-strategy-forget-training-and--focus-on-inference/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_business_962fe8a7",
+      "type": "text",
+      "x": 940,
+      "y": 270,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo)**\n_Score: 80.85_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_5ff5c50d",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[OpenAI boss says US government wants closer ties with AI firms over security risks](https://www.bbc.co.uk/news/articles/c60mdjxzvrero)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_geopolitics_a1650301",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Breaking Ground On New Era Of US Semiconductor Leadership](https://www.forbes.com/sites/tiriasresearch/2026/12/07/breaking-ground-on-new-era-of-us-semiconductor-leadership/)**\n_Score: 70.75_"
+    },
+    {
+      "id": "art_geopolitics_c2dc0512",
+      "type": "text",
+      "x": 940,
+      "y": 530,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o)**\n_Score: 70.75_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_d2830e6a",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_8b18871b",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_02dd4f75",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_fbabbc73",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_735b1208",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_90b8ef4b",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2e7d28ec",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_40f046af",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_904f85f3",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_6fe6810b",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_2eb226ef",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_6e6e07d3",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_16b7b1a8",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_505427a9",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_0cfe7948",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_b0add652",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_1172e5ed",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_5ef67854",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_5e71fc93",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_1017c4b7",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_3a074d55",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_962fe8a7",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_eccc264e",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2a3543b6",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_5ff5c50d",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_b6bf2bce",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_a1650301",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_4a4e4d53",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_c2dc0512",
+      "toSide": "left"
+    }
+  ]
+}

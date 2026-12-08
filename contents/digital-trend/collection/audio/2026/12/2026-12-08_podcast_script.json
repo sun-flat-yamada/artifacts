@@ -1,0 +1,94 @@
+{
+  "title": "Daily Audio Briefing (2026-12-08)",
+  "date": "2026-12-08",
+  "language": "ja",
+  "turns": [
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "みなさんこんにちは！デジタル・トレンド・フローへようこそ。アナリストのケンタです。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "エンジニアのアオイです！本日2026-12-08の最新テクノロジー動向をコンパクトにお届けします。ケンタさん、今日のトップニュースは何でしょうか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "本日の最重要ニュースは、「Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs」です。 大規模言語モデル（LLM）およびマルチモーダル大言語モデル（MLLM）における推論コストの削減と効率化において、モデルのパラメータ更新を必要とせずに推論の長さを動的に制御する新しい手法が提案されました。このアプローチでは、推論の終了境界に対するアテンションを択一的にマスキングすることで、タスクの難易度に応じたきめ細やかなコントロールを実現しています。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "技術的なポイントや進歩はどこにあるんでしょうか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "パラメータを一切更新せず、アテンションの選択的マスキングのみでテキスト・マルチモーダル推論のトークン数を平均32.9%〜35."
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "導入するうえで気をつけることはありますか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "推論プロセスの動的な制御ロジックを既存のサービング基架（vLLMやTGI等）に組み込む際の実装コストや、アテンションマスク操作に伴うカーネル最適化の必要性。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "私たち開発者やエンジニアとしては、どう向き合うべきですか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "現在推論コストの最適化に直面しているチームは、本手法のアルゴリズム（論文公開のコードベース）を確認し、社内の推論パイプライン（特に長文・マルチモーダル処理）へのPoC適用を検討すること。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "🔬 AI・LLM 研究の分野ではどんな動きがありましたか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "「CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning」です。オペレータを意識した共同確率的丸め（joint stochastic rounding）フレームワーク「CoSR」により、マルチタスク強化学習におけるトレーニング状態メモリを73.69%削減。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "ほかにはどうですか？ 🛠️ 開発ツール・IDE統合の分野ではどんな動きがありましたか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "「langbot-app/LangBot」です。DiscordやSlack、LINE、Telegramなど多様なIMプラットフォームに対応し、ChatGPTやClaude、DeepSeekなどのAIモデルを統合できるプロダクショングレードのエージェント型IMボット構築プラットフォーム。"
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "ほかにはどうですか？ 💼 ビジネス動向の分野ではどんな動きがありましたか？"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "「Elon Musk's Tesla and SpaceX call off talks over mega-merger」です。テスラとスペースXが、条件や企業評価額の不一致により、1兆ドル規模の歴史的メガ合併に向けた協議を正式に打ち切り。発表を受けてテスラの株価は11."
+    },
+    {
+      "speaker": "HostB",
+      "speakerName": "アオイ",
+      "text": "気になった方はぜひリンク元の一次情報もあわせてご覧くださいね！"
+    },
+    {
+      "speaker": "HostA",
+      "speakerName": "ケンタ",
+      "text": "それでは、また明日のデイリーブリーフィングでお会いしましょう。良い一日を！"
+    }
+  ],
+  "markdown": "# 🎙️ デイリーAIポッドキャスト (2026-12-08)\n**出演**: ケンタ（解説アナリスト）、アオイ（エンジニア） | **想定再生時間**: 約4分\n\n---\n\n**ケンタ**: みなさんこんにちは！デジタル・トレンド・フローへようこそ。アナリストのケンタです。\n\n**アオイ**: エンジニアのアオイです！本日2026-12-08の最新テクノロジー動向をコンパクトにお届けします。ケンタさん、今日のトップニュースは何でしょうか？\n\n**ケンタ**: 本日の最重要ニュースは、「Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs」です。 大規模言語モデル（LLM）およびマルチモーダル大言語モデル（MLLM）における推論コストの削減と効率化において、モデルのパラメータ更新を必要とせずに推論の長さを動的に制御する新しい手法が提案されました。このアプローチでは、推論の終了境界に対するアテンションを択一的にマスキングすることで、タスクの難易度に応じたきめ細やかなコントロールを実現しています。\n\n**アオイ**: 技術的なポイントや進歩はどこにあるんでしょうか？\n\n**ケンタ**: パラメータを一切更新せず、アテンションの選択的マスキングのみでテキスト・マルチモーダル推論のトークン数を平均32.9%〜35.\n\n**アオイ**: 導入するうえで気をつけることはありますか？\n\n**ケンタ**: 推論プロセスの動的な制御ロジックを既存のサービング基架（vLLMやTGI等）に組み込む際の実装コストや、アテンションマスク操作に伴うカーネル最適化の必要性。\n\n**アオイ**: 私たち開発者やエンジニアとしては、どう向き合うべきですか？\n\n**ケンタ**: 現在推論コストの最適化に直面しているチームは、本手法のアルゴリズム（論文公開のコードベース）を確認し、社内の推論パイプライン（特に長文・マルチモーダル処理）へのPoC適用を検討すること。\n\n**アオイ**: 🔬 AI・LLM 研究の分野ではどんな動きがありましたか？\n\n**ケンタ**: 「CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning」です。オペレータを意識した共同確率的丸め（joint stochastic rounding）フレームワーク「CoSR」により、マルチタスク強化学習におけるトレーニング状態メモリを73.69%削減。\n\n**アオイ**: ほかにはどうですか？ 🛠️ 開発ツール・IDE統合の分野ではどんな動きがありましたか？\n\n**ケンタ**: 「langbot-app/LangBot」です。DiscordやSlack、LINE、Telegramなど多様なIMプラットフォームに対応し、ChatGPTやClaude、DeepSeekなどのAIモデルを統合できるプロダクショングレードのエージェント型IMボット構築プラットフォーム。\n\n**アオイ**: ほかにはどうですか？ 💼 ビジネス動向の分野ではどんな動きがありましたか？\n\n**ケンタ**: 「Elon Musk's Tesla and SpaceX call off talks over mega-merger」です。テスラとスペースXが、条件や企業評価額の不一致により、1兆ドル規模の歴史的メガ合併に向けた協議を正式に打ち切り。発表を受けてテスラの株価は11.\n\n**アオイ**: 気になった方はぜひリンク元の一次情報もあわせてご覧くださいね！\n\n**ケンタ**: それでは、また明日のデイリーブリーフィングでお会いしましょう。良い一日を！\n",
+  "estimatedDurationSec": 226
+}
