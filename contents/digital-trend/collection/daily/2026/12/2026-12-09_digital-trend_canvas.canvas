@@ -1,0 +1,238 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-09 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nNvidia社内弁護士が対中「非公開合意」を米議会で証言、Megaspeed社経由の25億ドル規模AIチップ不正迂回輸出で司法省が起訴\n\n[出典リンク](https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/Microsoft|Microsoft]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]\n- [[Technologies/MoE|MoE]]\n- [[Technologies/attention|attention]]\n- [[Technologies/agentic|agentic]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_d180d8b5",
+      "type": "text",
+      "x": 940,
+      "y": -320,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Poisson-Kernel Attention Initialization for Sparse MoE Pretraining](https://arxiv.org/abs/2612.12933v1)**\n_Score: 70.88_"
+    },
+    {
+      "id": "art_ai_research_a1cb8db2",
+      "type": "text",
+      "x": 940,
+      "y": -220,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)**\n_Score: 70.8_"
+    },
+    {
+      "id": "art_ai_research_855b7244",
+      "type": "text",
+      "x": 940,
+      "y": -120,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[FrontierEcon: Can AI Agents Meet the Standards of Economics' Top Five Journals?](https://arxiv.org/abs/2612.12909v1)**\n_Score: 60.86_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_ai_dev_tools_45929699",
+      "type": "text",
+      "x": 940,
+      "y": -60,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)**\n_Score: 60.85_"
+    },
+    {
+      "id": "art_ai_dev_tools_f16d0b5a",
+      "type": "text",
+      "x": 940,
+      "y": 40,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[expo/skills](https://github.com/expo/skills)**\n_Score: 60.85_"
+    },
+    {
+      "id": "art_ai_dev_tools_8838675a",
+      "type": "text",
+      "x": 940,
+      "y": 140,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[cactus-compute/cactus](https://github.com/cactus-compute/cactus)**\n_Score: 60.82_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_4fa5d41d",
+      "type": "text",
+      "x": 940,
+      "y": 200,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Nvidia made 'non-public' agreement with China, top lawyer tells Congress](https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_geopolitics_c38ba45e",
+      "type": "text",
+      "x": 940,
+      "y": 300,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[World on borrowed time with AI safety, Microsoft warns](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o)**\n_Score: 80.88_"
+    },
+    {
+      "id": "art_geopolitics_ece4fe92",
+      "type": "text",
+      "x": 940,
+      "y": 400,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo)**\n_Score: 80.88_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_e07c3199",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_608aa42e",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_88bf2afd",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_d180d8b5",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_6b64a58e",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_a1cb8db2",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_8add0ce6",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_855b7244",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_fba163c5",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_fa9e0534",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_45929699",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c4937838",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_f16d0b5a",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_54e32fde",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_8838675a",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_46420bb0",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2abcb147",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_4fa5d41d",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_a4ab53a8",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_c38ba45e",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_91d27eae",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_ece4fe92",
+      "toSide": "left"
+    }
+  ]
+}
