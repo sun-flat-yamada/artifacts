@@ -1,0 +1,255 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-11 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nNvidiaがAIチップ販売モデルを全面刷新へ：密輸問題の表面化と先端ハードウェア調達の構造変化\n\n[出典リンク](https://www.bbc.co.uk/news/articles/cmglr31p7w87o)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Google|Google]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/AWS|AWS]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/RLHF|RLHF]]\n- [[Technologies/distillation|distillation]]\n- [[Technologies/agentic|agentic]]\n- [[Technologies/Rust|Rust]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_814ffadc",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](https://arxiv.org/abs/2612.17333v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_ai_research_9a2afce2",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](https://arxiv.org/abs/2612.17319v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_ai_research_d72d3cfd",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts](https://arxiv.org/abs/2612.17306v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_ai_dev_tools_05612473",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[OpenAI Tests New Feature That Can Make Phone Calls For You](https://www.forbes.com/sites/anishasircar/2026/12/11/openai-tests-new-feature-that-can-make-phone-calls-for-you/)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_ea8a7a63",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Synopsys Brings Agentic AI To The Physics Of Chip Manufacturing](https://www.forbes.com/sites/marcochiappetta/2026/12/10/synopsys-brings-agentic-ai-to-the-physics-of-chip-manufacturing/)**\n_Score: 80.9_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **1件**"
+    },
+    {
+      "id": "art_business_911645f8",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[The AI Boom Is Running Into A Neocloud Financing Problem](https://www.forbes.com/sites/ronschmelzer/2026/12/10/the-ai-boom-is-running-into-a-neocloud-financing-problem/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_94554b17",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o)**\n_Score: 90.9_"
+    },
+    {
+      "id": "art_geopolitics_56d162a1",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[NIST’s Famous AI Risk Management Framework Of 2023 Gets Updated To New Super Intelligence Version 2.0](https://www.forbes.com/sites/lanceeliot/2026/12/11/nists-famous-ai-risk-management-framework-of-2023-gets-updated-to-new-super-intelligence-version-20/)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_geopolitics_725b5090",
+      "type": "text",
+      "x": 940,
+      "y": 530,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[AI’s Trust Crisis: 6 Safety And Governance Trends To Watch In 2027](https://www.forbes.com/sites/bernardmarr/2026/12/11/ais-trust-crisis-6-safety-and-governance-trends-to-watch-in-2027/)**\n_Score: 80.9_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_f6b53645",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_279e9b83",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_af278953",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_814ffadc",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_a900335f",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_9a2afce2",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_23fd62e3",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_d72d3cfd",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_20d2c99d",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_427645c7",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_05612473",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_147acc0e",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_ea8a7a63",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_76afc0c4",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_edff0453",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_911645f8",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_57f90909",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_63c0250d",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_94554b17",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2691944d",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_56d162a1",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c151d33e",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_725b5090",
+      "toSide": "left"
+    }
+  ]
+}
