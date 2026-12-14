@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-14 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n動画生成基盤モデルの新地平：MoEアーキテクチャ採用の「Wan2.2」が登場\n\n[出典リンク](https://github.com/Wan-Video/Wan2.2)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]\n- [[Technologies/diffusion|diffusion]]\n- [[Technologies/RAG|RAG]]\n- [[Technologies/MoE|MoE]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_4c6f83ef",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_ai_research_cf79a458",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://arxiv.org/abs/2612.19037v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "art_ai_research_d1250ddf",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_ai_dev_tools_e84b9f42",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)**\n_Score: 80.7_"
+    },
+    {
+      "id": "art_ai_dev_tools_317930d6",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_997864f2",
+      "type": "text",
+      "x": 940,
+      "y": 10,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**\n_Score: 60.85_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_business_760e20f6",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[AWS Ends 2026 With A Comeback And Enters 2027 With A Clean AI Strategy](https://www.forbes.com/sites/janakirammsv/2026/12/14/aws-ends-2026-with-a-comeback-and-enters-2027-with-a-clean-ai-strategy/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_business_c5cd46bf",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[1 Big Tech-Fueled Prediction For 2027: We Figure Out If We Can Trust AI](https://www.forbes.com/sites/joemckendrick/2026/12/13/1-big-tech-fueled-prediction-for-2027-we-figure-out-if-we-can-trust-ai/)**\n_Score: 70.8_"
+    },
+    {
+      "id": "art_business_8e7cc8a3",
+      "type": "text",
+      "x": 940,
+      "y": 270,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[AI Is Building Its Own Power Plants. Who Pays If It Goes Wrong?](https://www.forbes.com/sites/kensilverstein/2026/12/13/ai-is-building-its-own-power-plants-who-pays-if-it-goes-wrong/)**\n_Score: 70.75_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_geopolitics_f63d6d07",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams](https://theconversation.com/ai-cheating-from-smart-glasses-to-wireless-earphones-forces-south-korea-to-redesign-national-exams-297036)**\n_Score: 70.75_"
+    },
+    {
+      "id": "art_geopolitics_b95b398a",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Canada and India will cut or eliminate most bilateral tariffs, Carney says](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo)**\n_Score: 70.5_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_528af2b3",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_e48a0d89",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_52c0cdcd",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_4c6f83ef",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c39f4462",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_cf79a458",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2ef174b4",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_d1250ddf",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_2f172618",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_81518f9b",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_e84b9f42",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_0e546516",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_317930d6",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c3226eb7",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_997864f2",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_b706f930",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_fdf58324",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_760e20f6",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_cfd4c6fd",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_c5cd46bf",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_fccf9a0f",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_8e7cc8a3",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_18de0aa1",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_d774e8ba",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_f63d6d07",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_e0f40629",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_b95b398a",
+      "toSide": "left"
+    }
+  ]
+}
