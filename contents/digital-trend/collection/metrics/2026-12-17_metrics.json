@@ -1,159 +1,158 @@
 {
-  "run_id": "133156e0-42e5-44c4-97d4-4a3200fcedb3",
+  "run_id": "dde23796-7b50-428f-ad50-f3cd8da92399",
   "date": "2026-12-17",
-  "started_at": "2026-12-17T00:37:44.852Z",
-  "articles_ingested": 82,
-  "articles_skipped_evaluated": 11,
-  "articles_scored": 27,
+  "started_at": "2026-12-17T22:30:50.629Z",
+  "articles_ingested": 100,
+  "articles_skipped_evaluated": 3,
+  "articles_scored": 29,
   "articles_selected": 14,
   "articles_by_purpose": {
+    "🌍 政治・地政学": 3,
     "🔬 AI・LLM 研究": 5,
-    "🌍 政治・地政学": 2,
-    "🛠️ 開発ツール・IDE統合": 2
+    "🛠️ 開発ツール・IDE統合": 1,
+    "💼 ビジネス動向": 2
   },
   "llm_calls": [
     {
       "phase": "triage",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 5687,
-      "output_tokens": 4195,
-      "latency_ms": 7617,
-      "estimated_cost_usd": 0.012194
+      "input_tokens": 6934,
+      "output_tokens": 5100,
+      "latency_ms": 12333,
+      "estimated_cost_usd": 0.01483
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 2302,
-      "output_tokens": 295,
-      "latency_ms": 3300,
-      "estimated_cost_usd": 0.001428
+      "input_tokens": 2814,
+      "output_tokens": 227,
+      "latency_ms": 5282,
+      "estimated_cost_usd": 0.001412
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 1568,
-      "output_tokens": 243,
-      "latency_ms": 1008,
-      "estimated_cost_usd": 0.001078
+      "input_tokens": 615,
+      "output_tokens": 219,
+      "latency_ms": 4988,
+      "estimated_cost_usd": 0.000732
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 394,
+      "input_tokens": 573,
+      "output_tokens": 215,
+      "latency_ms": 2692,
+      "estimated_cost_usd": 0.000709
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1829,
+      "output_tokens": 166,
+      "latency_ms": 1247,
+      "estimated_cost_usd": 0.000964
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 373,
+      "output_tokens": 80,
+      "latency_ms": 3882,
+      "estimated_cost_usd": 0.000312
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 3327,
+      "output_tokens": 214,
+      "latency_ms": 4669,
+      "estimated_cost_usd": 0.001533
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 2628,
+      "output_tokens": 275,
+      "latency_ms": 5068,
+      "estimated_cost_usd": 0.001476
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 2464,
+      "output_tokens": 324,
+      "latency_ms": 2724,
+      "estimated_cost_usd": 0.001549
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1163,
+      "output_tokens": 233,
+      "latency_ms": 2324,
+      "estimated_cost_usd": 0.000931
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 536,
+      "output_tokens": 236,
+      "latency_ms": 3119,
+      "estimated_cost_usd": 0.000751
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 389,
+      "output_tokens": 90,
+      "latency_ms": 892,
+      "estimated_cost_usd": 0.000342
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1708,
+      "output_tokens": 292,
+      "latency_ms": 4158,
+      "estimated_cost_usd": 0.001242
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1916,
+      "output_tokens": 219,
+      "latency_ms": 3621,
+      "estimated_cost_usd": 0.001122
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 396,
       "output_tokens": 95,
-      "latency_ms": 770,
+      "latency_ms": 4340,
       "estimated_cost_usd": 0.000356
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 1403,
-      "output_tokens": 257,
-      "latency_ms": 1059,
-      "estimated_cost_usd": 0.001063
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 2602,
-      "output_tokens": 288,
-      "latency_ms": 1207,
-      "estimated_cost_usd": 0.001501
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 2347,
-      "output_tokens": 182,
-      "latency_ms": 1123,
-      "estimated_cost_usd": 0.001159
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 368,
-      "output_tokens": 114,
-      "latency_ms": 3216,
-      "estimated_cost_usd": 0.000395
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 399,
-      "output_tokens": 91,
-      "latency_ms": 932,
-      "estimated_cost_usd": 0.000347
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 385,
-      "output_tokens": 88,
-      "latency_ms": 788,
-      "estimated_cost_usd": 0.000335
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 381,
-      "output_tokens": 77,
-      "latency_ms": 800,
-      "estimated_cost_usd": 0.000307
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 399,
-      "output_tokens": 97,
-      "latency_ms": 838,
-      "estimated_cost_usd": 0.000362
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 392,
-      "output_tokens": 134,
-      "latency_ms": 760,
-      "estimated_cost_usd": 0.000453
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 2391,
-      "output_tokens": 246,
-      "latency_ms": 1195,
-      "estimated_cost_usd": 0.001332
-    },
-    {
-      "phase": "map",
-      "model": "gemini-3.5-flash-lite",
-      "input_tokens": 861,
-      "output_tokens": 238,
-      "latency_ms": 998,
-      "estimated_cost_usd": 0.000853
     },
     {
       "phase": "reduce",
       "model": "gemini-3.8-flash",
-      "input_tokens": 2380,
-      "output_tokens": 2370,
-      "latency_ms": 88295,
-      "estimated_cost_usd": 0.010673
+      "input_tokens": 2878,
+      "output_tokens": 2695,
+      "latency_ms": 43135,
+      "estimated_cost_usd": 0.012265
     }
   ],
   "total_tokens": {
-    "input": 24259,
-    "output": 9010
+    "input": 30543,
+    "output": 10680
   },
-  "total_cost_usd": 0.033836,
+  "total_cost_usd": 0.040526000000000006,
   "errors": [
     "Source \"VentureBeat\": Failed to fetch RSS feed [VentureBeat]: Status code 429",
     "Source \"Newsweek World\": Failed to fetch RSS feed [Newsweek World]: Status code 406",
-    "Map failed for https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/: Map response contained no usable facts",
-    "Map failed for https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/: Map response contained no usable facts",
-    "Map failed for https://www.forbes.com/sites/chuckbrooks/2026/12/16/the-agentic-ai-cyber-threat-what-measures-every-business-must-take/: Map response contained no usable facts",
-    "Map failed for https://www.forbes.com/sites/jeffgapusan/2026/12/16/ai-agents-can-move-money-faster-than-companies-can-recover-it/: Map response contained no usable facts",
-    "Map failed for https://www.forbes.com/sites/josipamajic/2026/12/16/a16z-leads-crypto-venture-funds-pivoting-to-ai-and-frontier-tech/: Map response contained no usable facts"
+    "Map failed for https://www.forbes.com/sites/robertszczerba/2026/12/17/ai-startup-pitches-that-are-dead-on-arrival/: Map response contained no usable facts",
+    "Map failed for https://www.forbes.com/sites/vinaykuruvila/2026/12/17/four-principles-to-let-non-engineers-ship-code-without-breaking-it/: Map response contained no usable facts",
+    "Map failed for https://www.forbes.com/sites/joemckendrick/2026/12/17/skills-that-matter-for-the-next-5-years-theyre-not-all-technical/: Map response contained no usable facts"
   ],
   "sources_status": [
     {
@@ -209,21 +208,21 @@
       "name": "arXiv AI Papers",
       "type": "arxiv",
       "status": "ok",
-      "article_count": 11,
+      "article_count": 15,
       "failure_streak": 0
     },
     {
       "name": "Hacker News Top Stories",
       "type": "hackernews",
       "status": "ok",
-      "article_count": 14,
+      "article_count": 18,
       "failure_streak": 0
     },
     {
       "name": "GitHub Trending (Python)",
       "type": "github_trending",
       "status": "ok",
-      "article_count": 7,
+      "article_count": 4,
       "failure_streak": 0
     },
     {
@@ -253,21 +252,21 @@
       "name": "BBC News World",
       "type": "rss",
       "status": "ok",
-      "article_count": 27,
+      "article_count": 28,
       "failure_streak": 0
     },
     {
       "name": "The Conversation Global",
       "type": "rss",
       "status": "ok",
-      "article_count": 9,
+      "article_count": 13,
       "failure_streak": 0
     }
   ],
   "extraction": {
-    "attempted": 27,
+    "attempted": 30,
     "failed": 0,
-    "fallback": 0
+    "fallback": 15
   },
   "prompts": {
     "triage": "triage_v1.md@e1c77255",
@@ -276,18 +275,18 @@
   },
   "triage": {
     "status": "ok",
-    "candidates": 82,
-    "kept": 27,
-    "dropped_irrelevant": 55,
-    "dropped_duplicate": 0,
-    "dropped_over_limit": 0,
+    "candidates": 100,
+    "kept": 30,
+    "dropped_irrelevant": 66,
+    "dropped_duplicate": 2,
+    "dropped_over_limit": 2,
     "batches": 1
   },
   "map_attempted": 14,
-  "map_succeeded": 9,
+  "map_succeeded": 11,
   "quality_score": 100,
   "run_status": "success",
   "status_reasons": [],
-  "finished_at": "2026-12-17T00:43:49.061Z",
-  "duration_ms": 364209
+  "finished_at": "2026-12-17T22:36:23.851Z",
+  "duration_ms": 333222
 }

@@ -8,7 +8,7 @@
       "width": 440,
       "height": 220,
       "color": "1",
-      "text": "# 📅 2026-12-17 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nAIがミレニアム懸賞問題に到達：Anthropicがリーマン予想のAI支援証明、OpenAIがナビエ・ストークス方程式の反例候補を提示\n\n[出典リンク](https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923)"
+      "text": "# 📅 2026-12-17 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n米上院公聴会でNvidia先端半導体の対中流出を巡り激論：商務長官が司法省によるファンCEO調査を示唆\n\n[出典リンク](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o)"
     },
     {
       "id": "entities_summary",
@@ -18,112 +18,142 @@
       "width": 380,
       "height": 320,
       "color": "3",
-      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/transformer|transformer]]\n- [[Technologies/LLM|LLM]]"
+      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Google|Google]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/Mistral|Mistral]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/RAG|RAG]]\n- [[Technologies/MoE|MoE]]\n- [[Technologies/agentic|agentic]]\n- [[Technologies/function calling|function calling]]\n- [[Technologies/Rust|Rust]]"
     },
     {
       "id": "purpose_ai_research",
       "type": "text",
       "x": 540,
-      "y": -260,
+      "y": -390,
       "width": 320,
       "height": 180,
       "color": "4",
       "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
     },
     {
-      "id": "art_ai_research_e167c907",
+      "id": "art_ai_research_94e678b7",
       "type": "text",
       "x": 940,
-      "y": -320,
+      "y": -450,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?](https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923)**\n_Score: 80.9_"
+      "text": "**[Sampling a Language Model by Perturbing Its Weights](https://arxiv.org/abs/2612.27227v1)**\n_Score: 80.95_"
     },
     {
-      "id": "art_ai_research_09f7baa2",
+      "id": "art_ai_research_a874f41f",
       "type": "text",
       "x": 940,
-      "y": -220,
+      "y": -350,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[Where’s AI heading in 2027? The trends that may shape the year ahead](https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616)**\n_Score: 70.85_"
+      "text": "**[Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](https://arxiv.org/abs/2612.27214v1)**\n_Score: 80.9_"
     },
     {
-      "id": "art_ai_research_572379c9",
+      "id": "art_ai_research_46b776e1",
       "type": "text",
       "x": 940,
-      "y": -120,
+      "y": -250,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[OQC And QinetiQ Untangle RF Signals For Radar Using Quantum AI](https://www.forbes.com/sites/moorinsights/2026/12/16/oqc-and-qinetiq-untangle-rf-signals-for-radar-using-quantum-ai/)**\n_Score: 60.75_"
+      "text": "**[Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1)**\n_Score: 80.9_"
     },
     {
       "id": "purpose_ai_dev_tools",
       "type": "text",
       "x": 540,
-      "y": 0,
+      "y": -130,
       "width": 320,
       "height": 180,
       "color": "4",
-      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **2件**"
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **1件**"
     },
     {
-      "id": "art_ai_dev_tools_e9464f5b",
+      "id": "art_ai_dev_tools_2450395b",
       "type": "text",
       "x": 940,
-      "y": -60,
+      "y": -190,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[wshobson/agents](https://github.com/wshobson/agents)**\n_Score: 70.9_"
+      "text": "**[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)**\n_Score: 70.85_"
     },
     {
-      "id": "art_ai_dev_tools_75a7e446",
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_business_c107f420",
       "type": "text",
       "x": 940,
-      "y": 40,
+      "y": 70,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[7 Things To Know About OpenAI Skydive](https://www.forbes.com/sites/johnwerner/2026/12/16/7-things-to-know-about-openai-skydive/)**\n_Score: 70.85_"
+      "text": "**[What The Agentic Protocol Race Means For Your Product Data](https://www.forbes.com/councils/forbestechcouncil/2026/12/17/what-the-agentic-protocol-race-means-for-your-product-data/)**\n_Score: 70.8_"
+    },
+    {
+      "id": "art_business_127e3f0c",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project)**\n_Score: 70.75_"
     },
     {
       "id": "purpose_geopolitics",
       "type": "text",
       "x": 540,
-      "y": 260,
+      "y": 390,
       "width": 320,
       "height": 180,
       "color": "4",
-      "text": "## 🌍 政治・地政学\n\n収集件数: **2件**"
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
     },
     {
-      "id": "art_geopolitics_d783444f",
+      "id": "art_geopolitics_255960d0",
       "type": "text",
       "x": 940,
-      "y": 200,
+      "y": 330,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[Trump and Xi’s G20 dinner signals calm, but US-China tensions aren’t going away](https://theconversation.com/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-away-299267)**\n_Score: 80.85_"
+      "text": "**[US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o)**\n_Score: 90.85_"
     },
     {
-      "id": "art_geopolitics_19c10d52",
+      "id": "art_geopolitics_7cb0bdc2",
       "type": "text",
       "x": 940,
-      "y": 300,
+      "y": 430,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[G20 exposes rifts between Trump and allies on Russia](https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko)**\n_Score: 80.8_"
+      "text": "**[India and EU sign 'mother of all deals' as Trump reshapes global trade](https://www.bbc.co.uk/news/articles/c61wrrqwve1do)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_geopolitics_db454264",
+      "type": "text",
+      "x": 940,
+      "y": 530,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go)**\n_Score: 80.75_"
     }
   ],
   "edges": [
     {
-      "id": "edge_ent_13d58ec0",
+      "id": "edge_ent_df4c1a8d",
       "fromNode": "entities_summary",
       "fromSide": "right",
       "toNode": "root_daily",
@@ -131,73 +161,94 @@
       "label": "関連エンティティ"
     },
     {
-      "id": "edge_cat_144b0a3b",
+      "id": "edge_cat_0aa81ced",
       "fromNode": "root_daily",
       "fromSide": "right",
       "toNode": "purpose_ai_research",
       "toSide": "left"
     },
     {
-      "id": "edge_art_2827e907",
+      "id": "edge_art_6fb969da",
       "fromNode": "purpose_ai_research",
       "fromSide": "right",
-      "toNode": "art_ai_research_e167c907",
+      "toNode": "art_ai_research_94e678b7",
       "toSide": "left"
     },
     {
-      "id": "edge_art_d0b7de48",
+      "id": "edge_art_58f8c999",
       "fromNode": "purpose_ai_research",
       "fromSide": "right",
-      "toNode": "art_ai_research_09f7baa2",
+      "toNode": "art_ai_research_a874f41f",
       "toSide": "left"
     },
     {
-      "id": "edge_art_5cb2544f",
+      "id": "edge_art_b2670017",
       "fromNode": "purpose_ai_research",
       "fromSide": "right",
-      "toNode": "art_ai_research_572379c9",
+      "toNode": "art_ai_research_46b776e1",
       "toSide": "left"
     },
     {
-      "id": "edge_cat_872885c4",
+      "id": "edge_cat_6a42e32e",
       "fromNode": "root_daily",
       "fromSide": "right",
       "toNode": "purpose_ai_dev_tools",
       "toSide": "left"
     },
     {
-      "id": "edge_art_c8d8cf3e",
+      "id": "edge_art_03bbf449",
       "fromNode": "purpose_ai_dev_tools",
       "fromSide": "right",
-      "toNode": "art_ai_dev_tools_e9464f5b",
+      "toNode": "art_ai_dev_tools_2450395b",
       "toSide": "left"
     },
     {
-      "id": "edge_art_15be9bcb",
-      "fromNode": "purpose_ai_dev_tools",
+      "id": "edge_cat_92851048",
+      "fromNode": "root_daily",
       "fromSide": "right",
-      "toNode": "art_ai_dev_tools_75a7e446",
+      "toNode": "purpose_business",
       "toSide": "left"
     },
     {
-      "id": "edge_cat_8b62dad1",
+      "id": "edge_art_db939c83",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_c107f420",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_29675379",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_127e3f0c",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_07366b49",
       "fromNode": "root_daily",
       "fromSide": "right",
       "toNode": "purpose_geopolitics",
       "toSide": "left"
     },
     {
-      "id": "edge_art_f0ba267d",
+      "id": "edge_art_045767c1",
       "fromNode": "purpose_geopolitics",
       "fromSide": "right",
-      "toNode": "art_geopolitics_d783444f",
+      "toNode": "art_geopolitics_255960d0",
       "toSide": "left"
     },
     {
-      "id": "edge_art_915dc078",
+      "id": "edge_art_e34a0bf1",
       "fromNode": "purpose_geopolitics",
       "fromSide": "right",
-      "toNode": "art_geopolitics_19c10d52",
+      "toNode": "art_geopolitics_7cb0bdc2",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_9c3b8e0e",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_db454264",
       "toSide": "left"
     }
   ]
