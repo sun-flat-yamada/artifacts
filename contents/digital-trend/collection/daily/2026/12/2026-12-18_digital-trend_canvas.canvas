@@ -1,0 +1,272 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-18 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n公開AIベンチマークの信頼性危機：グレーダーの欠陥、環境依存、そして評価産業の構造的課題\n\n[出典リンク](https://hamel.dev/blog/posts/benchmarks/)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Google|Google]]\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]\n- [[Technologies/RAG|RAG]]\n- [[Technologies/embedding|embedding]]\n- [[Technologies/Docker|Docker]]\n- [[Technologies/Rust|Rust]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_dd510b57",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_ai_research_0f676283",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)**\n_Score: 80.8_"
+    },
+    {
+      "id": "art_ai_research_05473ad7",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)**\n_Score: 80.8_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_ai_dev_tools_3c4ceebb",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[langgenius/dify](https://github.com/langgenius/dify)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_ai_dev_tools_76ac5633",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Anthropic's Rattle Language](https://github.com/anthropics/rattle)**\n_Score: 80.8_"
+    },
+    {
+      "id": "art_ai_dev_tools_23f08027",
+      "type": "text",
+      "x": 940,
+      "y": 10,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit)**\n_Score: 70.85_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **1件**"
+    },
+    {
+      "id": "art_business_3573fe30",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[How A Norwegian Billionaire’s Data Center Bet Went Sideways](https://www.forbes.com/sites/iainmartin/2026/12/18/how-a-norwegian-billionaires-data-center-bet-went-sideways/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_48b4427c",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[German states back commission to assess possible ban on far-right AfD](https://www.bbc.co.uk/news/articles/cm7022219kl4o)**\n_Score: 70.8_"
+    },
+    {
+      "id": "art_geopolitics_1b95c0b0",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o)**\n_Score: 70.8_"
+    },
+    {
+      "id": "art_geopolitics_ae3e7677",
+      "type": "text",
+      "x": 940,
+      "y": 530,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt](https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133)**\n_Score: 70.8_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_76278505",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_7b64aa4e",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2cc7d731",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_dd510b57",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2c3d69f9",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_0f676283",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c880f78f",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_05473ad7",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_97a2abe5",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_9797847e",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_3c4ceebb",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_8ac5f19a",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_76ac5633",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_cea642f8",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_23f08027",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_dfeb2fa3",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_6e4d8f3f",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_3573fe30",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_bfabc223",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_8dbb8362",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_48b4427c",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_d02fe473",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_1b95c0b0",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_9e8b37a3",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_ae3e7677",
+      "toSide": "left"
+    }
+  ]
+}
