@@ -1,0 +1,255 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-19 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nマルチプラットフォーム対応のオープンソース音声・画面操作エージェント「Open Skydive」が登場\n\n[出典リンク](https://github.com/Anil-matcha/open-skydive)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Google|Google]]\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/Meta|Meta]]\n- [[Entities/Mistral|Mistral]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/vector database|vector database]]\n- [[Technologies/agentic|agentic]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_ai_research_6764c2a1",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Mistral’s NemoChonks Open Models Are Now The Strongest Outside China](https://www.forbes.com/sites/timkeary/2026/12/19/mistrals-nemochonks-open-models-are-now-the-strongest-outside-china/)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_research_df16b0d3",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[google/GNM](https://github.com/google/GNM)**\n_Score: 60.85_"
+    },
+    {
+      "id": "art_ai_research_04062c00",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)**\n_Score: 60.8_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_ai_dev_tools_0d336c8d",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_6213e0d3",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Why Researchers Are Bringing Agentic AI To The Deskside](https://www.forbes.com/sites/delltechnologies/2026/12/18/why-researchers-are-bringing-agentic-ai-to-the-deskside/)**\n_Score: 70.8_"
+    },
+    {
+      "id": "art_ai_dev_tools_b9d15913",
+      "type": "text",
+      "x": 940,
+      "y": 10,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[openbq-org/OpenBB](https://github.com/openbq-org/OpenBB)**\n_Score: 60.8_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **1件**"
+    },
+    {
+      "id": "art_business_e9b1dac7",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Why Standalone Vector Databases Are Running Out Of Reasons To Exist](https://www.forbes.com/sites/janakirammsv/2026/12/18/why-standalone-vector-databases-are-running-out-of-reasons-to-exist/)**\n_Score: 60.7_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_geopolitics_8c8e7b45",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)**\n_Score: 70.5_"
+    },
+    {
+      "id": "art_geopolitics_83a8ae0d",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[The UN can’t agree on a new secretary-general. What happens now?](https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357)**\n_Score: 60.5_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_cc728db4",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_bb28d782",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_54366530",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_6764c2a1",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_5f571579",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_df16b0d3",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_465d65bd",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_04062c00",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_8f687493",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_15e86787",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_0d336c8d",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_344c530c",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_6213e0d3",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_edad0eff",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_b9d15913",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_99ed9252",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_0c7e089b",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_e9b1dac7",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_b68a18b4",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_31c64074",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_8c8e7b45",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_6c68f2e0",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_83a8ae0d",
+      "toSide": "left"
+    }
+  ]
+}
