@@ -1,0 +1,54 @@
+<h1>Weekly Trend Report 2026-W51 (2026-12-14 ~ 2026-12-20)</h1>
+<h2>📈 今週のトレンド概要</h2>
+<p>2026年第51週（12月14日〜12月20日）は、AI・LLM領域におけるオープンウェイトモデルのアーキテクチャ革新が加速する一方で、サプライチェーンの地政学的緊張と評価指標（ベンチマーク）の信頼性危機が表面化した、業界の転換点となる1週間でした。特に、Mistral AIによる「Mistral 5」シリーズ（Flash / Nano）の発表や、動画生成におけるMoE（Mixture-of-Experts）の本格統合（「Wan2.2」）は、モデルの巨大化と推論コストのトレードオフを打破する技術的ブレークスルーとして大きな注目を集めました。</p>
+<p>一方で、 Anthropic共同創業者によるシンギュラリティの現実味の言及や、オープンAIのフルデュプレックス動画対応（「GPT-Live-1.2」）など、AIの自律性やスピードが人間のガバナンス能力を超えるリスクが現実的な課題として浮き彫りになりました。米上院公聴会におけるNvidia先端半導体の対中流出を巡る司法省調査の示唆や、公開ベンチマークの構造的欠陥に関する告発（Hamel Husain氏の報告等）など、技術の進歩スピードに規制や評価のインフラストラクチャが追いつかない歪みが、開発・ビジネスの両面で深刻な議論を呼んでいます。</p>
+<p>こうした動向は、単なるモデル性能の向上競争から、実運用におけるガバナンス、コンプライアンス、およびローカル環境での高効率実行（オンプレミス化）へのシフトが急務であることを示しています。エンジニアリング組織においては、公開スコアへの盲信を排し、自社特有の評価スイートやセキュアなエージェント実行環境の構築へ舵を切る必要があります。</p>
+<hr>
+<h2>🔥 週間トップトピックス</h2>
+<ol>
+<li><strong>Mistral 5の衝撃：ハイブリッドMoEとgated DeltaProductによるオープン推論の新潮流</strong>: Mistral AIがNVIDIAと共同開発した「Mistral 5 Flash」（422B総 / 24Bアクティブ）および「Mistral 5 Nano」（95B総 / 7Bアクティブ）を発表。線形アテンション変種とgated DeltaProduct層の統合により、長文脈時のKVキャッシュ肥大化を抑えつつオープン推論の最高峰性能を実現し、オンプレミス活用の現実解を提示しました。 — <strong>出典</strong>: <a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html" target="_blank" rel="noopener noreferrer">Mistral 5 Architecture Notes</a> | [2026-12-20]</li>
+<li><strong>動画生成モデルにおけるMoEアーキテクチャの本格統合「Wan2.2」</strong>: オープンソースの動画生成「Wan」シリーズの最新版が公開され、拡散モデルへのMoE統合により計算コストを抑えたパラメータ拡張を達成。RTX 4090単体での720P/24fps推論を可能にし、動画生成のローカル・エッジ運用への道を切り拓きました。 — <strong>出典</strong>: <a href="https://github.com/Wan-Video/Wan2.2" target="_blank" rel="noopener noreferrer">Wan-Video/Wan2.2</a> | [2026-12-14]</li>
+<li><strong>米上院公聴会：Nvidia半導体の対中流出を巡り司法省調査の可能性が浮上</strong>: 商務長官が米国の輸出規制対象である最先端AI半導体の迂回流入問題に関連し、Nvidiaのジェンスン・ファンCEOに対する司法省調査を示唆。サプライチェーンのKYC（顧客確認）およびハードウェアトレーサビリティの要求水準が金融機関並みへ引き上げられる契機となりました。 — <strong>出典</strong>: <a href="https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o" target="_blank" rel="noopener noreferrer">US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing</a> | [2026-12-17]</li>
+<li><strong>公開AIベンチマークの信頼性危機と評価産業の構造的欠陥</strong>: 業界標準とされる公開ベンチマーク（SWE-benchやLiveMCPBench等）において、グレーダーの欠陥や環境依存による深刻なスコアの乱高下（23回の試行で19pt変動など）が判明。評価産業の商業化とベンチマーク・ハッキングの実態が明るみに出ました。 — <strong>出典</strong>: <a href="https://hamel.dev/blog/posts/benchmarks/" target="_blank" rel="noopener noreferrer">Lies, Damned Lies, and AI Benchmarks</a> | [2026-12-18]</li>
+<li><strong>クロスプラットフォーム対応のオープンソース音声・画面エージェント「Open Skydive」</strong>: macOS、Windows、Linuxを横断し、音声対話とリアルタイム画面操作をローカル／クラウド双方で実行可能なOSSエージェントが登場。パスワード自動マスクなどの安全機構を備え、エンタープライズのデスクトップ自動化におけるリファレンスとなりました。 — <strong>出典</strong>: <a href="https://github.com/Anil-matcha/open-skydive" target="_blank" rel="noopener noreferrer">Anil-matcha/open-skydive</a> | [2026-12-19]</li>
+</ol>
+<hr>
+<h2>📊 カテゴリ別動向</h2>
+<h3>🔬 AI・LLM 研究</h3>
+<div>今週の研究開発領域では、モデルの超効率化と自律エージェントの評価基盤に大きな進展が見られました。Mistral 5やWan2.2に見られるように、スパースMoEやハイブリッドアテンション構造を駆使して、実用的なリソース制約下（コンシューマGPUやオンプレミス環境）でフロンティア級のパフォーマンスを発揮する設計が主流となっています。一方で、Anthropicが事前学習研究に関するセーフガードを大幅に強化するなど、モデルの自律的自己改善に対する警戒感も高まっており、技術の深化と安全管理のバランスが最大の論点となっています。 — <strong>出典</strong>: <a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener noreferrer">Mistral 5 Nano and Flash</a> | [2026-12-17], <a href="https://www.bbc.co.uk/news/articles/cq1436k00yvlo" target="_blank" rel="noopener noreferrer">Anthropic Safety Update</a> | [2026-12-16]</div>
+<h3>🛠️ 開発ツール・IDE統合</h3>
+<div>開発ツール・エージェント領域では、クラウドAPI依存からの脱却と、セキュリティ・プライバシー保護を優先したローカル実行環境の整備が加速しています。「Open Skydive」に代表されるように、音声認識から画面操作、LLM推論までをローカル完結させつつ、意図しない情報漏洩を防ぐヒューマンインザループ（緊急停止やパスワード隠蔽）を組み込んだ実装パターンが確立されつつあります。また、公開ベンチマークの信頼性低下を受け、開発現場では外部スコアに依存せず、自社固有の評価スイート（Evals）を自前で構築する動きが急務となっています。 — <strong>出典</strong>: <a href="https://github.com/Anil-matcha/open-skydive" target="_blank" rel="noopener noreferrer">Anil-matcha/open-skydive</a> | [2026-12-19], <a href="https://hamel.dev/blog/posts/benchmarks/" target="_blank" rel="noopener noreferrer">Lies, Damned Lies, and AI Benchmarks</a> | [2026-12-18]</div>
+<h3>💼 ビジネス動向</h3>
+<div>ビジネスおよびインフラ調達の現場では、フロンティアモデルの進化スピード（「人間が追いつけないシンギュラリティ」の到来宣言など）と、企業における実運用ガバナンスのギャップが課題となっています。商用APIのコスト最適化とオンプレミス展開の選択肢が広がった一方、ベンダー発表の誇大広告や信頼性の低い評価指標に基づく投資リスクが意識されるようになりました。企業は、エージェントをクリティカルパスに組み込む際のサーキットブレーカー（物理的遮断機構）の設計など、リスクヘッジを前提としたアーキテクチャ投資を迫られています。 — <strong>出典</strong>: <a href="https://www.bbc.co.uk/news/articles/cq1436k00yvlo" target="_blank" rel="noopener noreferrer">Point at which humans can no longer keep pace with AI has begun, Anthropic says</a> | [2026-12-16], <a href="https://github.com/Wan-Video/Wan2.2" target="_blank" rel="noopener noreferrer">Wan-Video/Wan2.2</a> | [2026-12-14]</div>
+<h3>🌍 政治・地政学</h3>
+<div>地政学の文脈では、米上院公聴会におけるNvidia先端半導体の対中流出を巡る激論が象徴するように、輸出管理の責任追跡が従来の製品仕様ベースからサプライチェーン全体およびハードウェアメーカーの「KYC責任」へと厳格化しています。シリコンレベルでの地理的・論理的アクティベーション制御やアテステーションプロトコルの実装が、グローバルに展開するインフラストラクチャ企業にとって不可欠な要件となりつつあります。 — <strong>出典</strong>: <a href="https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o" target="_blank" rel="noopener noreferrer">US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing</a> | [2026-12-17]</div>
+<hr>
+<h2>🔮 来週の注目ポイント</h2>
+<ul>
+<li><strong>オープンウェイト最新モデルの実環境検証</strong>: Mistral 5 Flash / NanoやWan2.2のコミュニティによる実測ベンチマークと、既存のvLLM等の推論エンジンにおける最適化状況の進展。</li>
+<li><strong>ハードウェア輸出規制を巡る追加措置の行方</strong>: 米司法省によるNvidia周辺の調査動向や、クラウド・ベアメタル調達におけるコンプライアンス要件（アテステーション実装等）の変化。</li>
+<li><strong>社内評価基盤（Evals）構築のベストプラクティス</strong>: 公開ベンチマークの信頼性低下を受けた、企業独自のLLM・エージェント評価パイプラインの標準化に向けたオープンソースツールの動向。</li>
+</ul>
+<h2>📐 トピックの推移（日次サマリーの集計・直近 14 日）</h2>
+<h3>📈 上昇トレンド</h3>
+<ul>
+<li><strong>Google</strong>: 7日で言及（前半 2 → 後半 5）</li>
+<li><strong>RAG</strong>: 5日で言及（前半 1 → 後半 4）</li>
+<li><strong>Rust</strong>: 4日で言及（前半 1 → 後半 3）</li>
+<li><strong>sanctions</strong>: 4日で言及（前半 1 → 後半 3）</li>
+<li><strong>diplomacy</strong>: 3日で言及（前半 1 → 後半 2）</li>
+<li><strong>summit</strong>: 3日で言及（前半 1 → 後半 2）</li>
+</ul>
+<h3>🆕 新規トピック</h3>
+<ul>
+<li><strong>Mistral</strong>: 3日で言及（期間の後半に初出）</li>
+<li><strong>SOTA</strong>: 2日で言及（期間の後半に初出）</li>
+</ul>
+<h3>📉 下降トレンド</h3>
+<ul>
+<li><strong>NVIDIA</strong>: 7日で言及（前半 5 → 後半 2）</li>
+<li><strong>GitHub Copilot</strong>: 5日で言及（前半 4 → 後半 1）</li>
+<li><strong>Hugging Face</strong>: 4日で言及（前半 4 → 後半 0）</li>
+<li><strong>AWS</strong>: 3日で言及（前半 3 → 後半 0）</li>
+<li><strong>fine-tuning</strong>: 3日で言及（前半 3 → 後半 0）</li>
+</ul>
