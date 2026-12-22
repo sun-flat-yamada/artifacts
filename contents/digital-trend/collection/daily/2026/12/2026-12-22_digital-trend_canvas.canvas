@@ -1,0 +1,238 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-22 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nNVIDIAが「NOCA」をOSS公開：安全なComputer-Use Agentの標準基盤を確立へ\n\n[出典リンク](https://github.com/NVIDIA/NOCA)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/Microsoft|Microsoft]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/fine-tuning|fine-tuning]]\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]\n- [[Technologies/agentic|agentic]]\n- [[Technologies/Rust|Rust]]\n- [[Technologies/TypeScript|TypeScript]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_6ed3951e",
+      "type": "text",
+      "x": 940,
+      "y": -320,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_ai_research_eb2dc6ad",
+      "type": "text",
+      "x": 940,
+      "y": -220,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_ai_research_7cdd76f2",
+      "type": "text",
+      "x": 940,
+      "y": -120,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Can Misalignment Spiral out of Control in AI Agent Teams?](https://arxiv.org/abs/2612.31309v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_ai_dev_tools_0fea27e1",
+      "type": "text",
+      "x": 940,
+      "y": -60,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)**\n_Score: 90.95_"
+    },
+    {
+      "id": "art_ai_dev_tools_09a4f5e5",
+      "type": "text",
+      "x": 940,
+      "y": 40,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**\n_Score: 90.85_"
+    },
+    {
+      "id": "art_ai_dev_tools_5e82a313",
+      "type": "text",
+      "x": 940,
+      "y": 140,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)**\n_Score: 80.95_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_05e63cef",
+      "type": "text",
+      "x": 940,
+      "y": 200,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o)**\n_Score: 90.95_"
+    },
+    {
+      "id": "art_geopolitics_5cf2ba96",
+      "type": "text",
+      "x": 940,
+      "y": 300,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Human Judgment In AI: The Governance Questions Leaders Should Ask](https://www.forbes.com/sites/heatherwishartsmith/2026/12/21/human-judgment-in-ai-the-governance-questions-leaders-should-ask/)**\n_Score: 70.85_"
+    },
+    {
+      "id": "art_geopolitics_0e24450a",
+      "type": "text",
+      "x": 940,
+      "y": 400,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Timothée Chalamet Is Worried About AI. Everyone Is. That’s The Problem.](https://www.forbes.com/sites/jasonsnyder/2026/12/21/timothe-chalamet-is-worried-about-ai-everyone-is-thats-the-problem/)**\n_Score: 70.85_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_54e53047",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_caa72910",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_536376bf",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_6ed3951e",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_0ffdb084",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_eb2dc6ad",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_26182741",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_7cdd76f2",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_f8d430ac",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_63df1ab4",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_0fea27e1",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c4bb0bee",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_09a4f5e5",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_9922fe01",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_5e82a313",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_9179fbea",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_5111dbce",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_05e63cef",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_09876bb2",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_5cf2ba96",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_7fe86915",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_0e24450a",
+      "toSide": "left"
+    }
+  ]
+}
