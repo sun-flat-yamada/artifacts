@@ -8,7 +8,7 @@
       "width": 440,
       "height": 220,
       "color": "1",
-      "text": "# 📅 2026-12-22 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nNVIDIAが「NOCA」をOSS公開：安全なComputer-Use Agentの標準基盤を確立へ\n\n[出典リンク](https://github.com/NVIDIA/NOCA)"
+      "text": "# 📅 2026-12-22 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n重み空間におけるアライメントの解体と防御：モデル自身が「メス」を握る時代の到来\n\n[出典リンク](https://arxiv.org/abs/2612.35476v1)"
     },
     {
       "id": "entities_summary",
@@ -18,132 +18,172 @@
       "width": 380,
       "height": 320,
       "color": "3",
-      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/Microsoft|Microsoft]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/fine-tuning|fine-tuning]]\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]\n- [[Technologies/agentic|agentic]]\n- [[Technologies/Rust|Rust]]\n- [[Technologies/TypeScript|TypeScript]]"
+      "text": "### 🏢 注目企業\n- [[Entities/Google|Google]]\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/Mistral|Mistral]]\n- [[Entities/Hugging Face|Hugging Face]]\n- [[Entities/DeepMind|DeepMind]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]\n- [[Technologies/RLHF|RLHF]]\n- [[Technologies/LoRA|LoRA]]\n- [[Technologies/Docker|Docker]]"
     },
     {
       "id": "purpose_ai_research",
       "type": "text",
       "x": 540,
-      "y": -260,
+      "y": -390,
       "width": 320,
       "height": 180,
       "color": "4",
       "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
     },
     {
-      "id": "art_ai_research_6ed3951e",
+      "id": "art_ai_research_8aaa7cc9",
       "type": "text",
       "x": 940,
-      "y": -320,
+      "y": -450,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345v1)**\n_Score: 80.95_"
+      "text": "**[When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476v1)**\n_Score: 80.95_"
     },
     {
-      "id": "art_ai_research_eb2dc6ad",
+      "id": "art_ai_research_6a4eb607",
       "type": "text",
       "x": 940,
-      "y": -220,
+      "y": -350,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328v1)**\n_Score: 80.95_"
+      "text": "**[LLM Agents Can Beat Commercial EDA Tool from Scratch](https://arxiv.org/abs/2612.35488v1)**\n_Score: 80.9_"
     },
     {
-      "id": "art_ai_research_7cdd76f2",
+      "id": "art_ai_research_182be6c5",
       "type": "text",
       "x": 940,
-      "y": -120,
+      "y": -250,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[Can Misalignment Spiral out of Control in AI Agent Teams?](https://arxiv.org/abs/2612.31309v1)**\n_Score: 80.95_"
+      "text": "**[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)**\n_Score: 80.85_"
     },
     {
       "id": "purpose_ai_dev_tools",
       "type": "text",
       "x": 540,
-      "y": 0,
+      "y": -130,
       "width": 320,
       "height": 180,
       "color": "4",
       "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **4件**"
     },
     {
-      "id": "art_ai_dev_tools_0fea27e1",
+      "id": "art_ai_dev_tools_f0f6033f",
       "type": "text",
       "x": 940,
-      "y": -60,
+      "y": -190,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)**\n_Score: 90.95_"
+      "text": "**[Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)**\n_Score: 70.85_"
     },
     {
-      "id": "art_ai_dev_tools_09a4f5e5",
+      "id": "art_ai_dev_tools_a3fd2762",
       "type": "text",
       "x": 940,
-      "y": 40,
+      "y": -90,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**\n_Score: 90.85_"
+      "text": "**[usestrix/strix](https://github.com/usestrix/strix)**\n_Score: 70.85_"
     },
     {
-      "id": "art_ai_dev_tools_5e82a313",
+      "id": "art_ai_dev_tools_73d331c1",
       "type": "text",
       "x": 940,
-      "y": 140,
+      "y": 10,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)**\n_Score: 80.95_"
+      "text": "**[Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)**\n_Score: 70.8_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_business_7393ba00",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Enterprise AI Needs More Than A Growing Model Arsenal](https://www.forbes.com/sites/garydrenik/2026/12/22/enterprise-ai-needs-more-than-a-growing-model-arsenal/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_business_16c8fa7d",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[AI Training Companies Are Buying AI Agent Platforms For Their Data](https://www.forbes.com/sites/ronschmelzer/2026/12/22/ai-training-companies-are-buying-ai-agent-platforms-for-their-data/)**\n_Score: 70.85_"
+    },
+    {
+      "id": "art_business_b84ec8bd",
+      "type": "text",
+      "x": 940,
+      "y": 270,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)**\n_Score: 70.8_"
     },
     {
       "id": "purpose_geopolitics",
       "type": "text",
       "x": 540,
-      "y": 260,
+      "y": 390,
       "width": 320,
       "height": 180,
       "color": "4",
       "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
     },
     {
-      "id": "art_geopolitics_05e63cef",
+      "id": "art_geopolitics_c0a67a90",
       "type": "text",
       "x": 940,
-      "y": 200,
+      "y": 330,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o)**\n_Score: 90.95_"
+      "text": "**[Elon Musk’s SpaceX Shares Hit Trump Accounts As ‘Universal Basic Income’ Becomes A Major Proposal To Tackle AI](https://www.forbes.com/sites/alisondurkee/2026/12/22/elon-musks-spacex-shares-hit-trump-accounts-as-universal-basic-income-becomes-a-major-proposal-to-tackle-ai/)**\n_Score: 70.8_"
     },
     {
-      "id": "art_geopolitics_5cf2ba96",
+      "id": "art_geopolitics_9dab605a",
       "type": "text",
       "x": 940,
-      "y": 300,
+      "y": 430,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[Human Judgment In AI: The Governance Questions Leaders Should Ask](https://www.forbes.com/sites/heatherwishartsmith/2026/12/21/human-judgment-in-ai-the-governance-questions-leaders-should-ask/)**\n_Score: 70.85_"
+      "text": "**[New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda](https://www.bbc.co.uk/news/articles/cmn003y2p407o)**\n_Score: 70.75_"
     },
     {
-      "id": "art_geopolitics_0e24450a",
+      "id": "art_geopolitics_0d37eb16",
       "type": "text",
       "x": 940,
-      "y": 400,
+      "y": 530,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[Timothée Chalamet Is Worried About AI. Everyone Is. That’s The Problem.](https://www.forbes.com/sites/jasonsnyder/2026/12/21/timothe-chalamet-is-worried-about-ai-everyone-is-thats-the-problem/)**\n_Score: 70.85_"
+      "text": "**[I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)**\n_Score: 70.7_"
     }
   ],
   "edges": [
     {
-      "id": "edge_ent_54e53047",
+      "id": "edge_ent_38d6a792",
       "fromNode": "entities_summary",
       "fromSide": "right",
       "toNode": "root_daily",
@@ -151,87 +191,115 @@
       "label": "関連エンティティ"
     },
     {
-      "id": "edge_cat_caa72910",
+      "id": "edge_cat_f7e40ade",
       "fromNode": "root_daily",
       "fromSide": "right",
       "toNode": "purpose_ai_research",
       "toSide": "left"
     },
     {
-      "id": "edge_art_536376bf",
+      "id": "edge_art_948f061a",
       "fromNode": "purpose_ai_research",
       "fromSide": "right",
-      "toNode": "art_ai_research_6ed3951e",
+      "toNode": "art_ai_research_8aaa7cc9",
       "toSide": "left"
     },
     {
-      "id": "edge_art_0ffdb084",
+      "id": "edge_art_2e3cf378",
       "fromNode": "purpose_ai_research",
       "fromSide": "right",
-      "toNode": "art_ai_research_eb2dc6ad",
+      "toNode": "art_ai_research_6a4eb607",
       "toSide": "left"
     },
     {
-      "id": "edge_art_26182741",
+      "id": "edge_art_36f73fa6",
       "fromNode": "purpose_ai_research",
       "fromSide": "right",
-      "toNode": "art_ai_research_7cdd76f2",
+      "toNode": "art_ai_research_182be6c5",
       "toSide": "left"
     },
     {
-      "id": "edge_cat_f8d430ac",
+      "id": "edge_cat_a677e007",
       "fromNode": "root_daily",
       "fromSide": "right",
       "toNode": "purpose_ai_dev_tools",
       "toSide": "left"
     },
     {
-      "id": "edge_art_63df1ab4",
+      "id": "edge_art_e6b3d54c",
       "fromNode": "purpose_ai_dev_tools",
       "fromSide": "right",
-      "toNode": "art_ai_dev_tools_0fea27e1",
+      "toNode": "art_ai_dev_tools_f0f6033f",
       "toSide": "left"
     },
     {
-      "id": "edge_art_c4bb0bee",
+      "id": "edge_art_6f463a92",
       "fromNode": "purpose_ai_dev_tools",
       "fromSide": "right",
-      "toNode": "art_ai_dev_tools_09a4f5e5",
+      "toNode": "art_ai_dev_tools_a3fd2762",
       "toSide": "left"
     },
     {
-      "id": "edge_art_9922fe01",
+      "id": "edge_art_e7dabebb",
       "fromNode": "purpose_ai_dev_tools",
       "fromSide": "right",
-      "toNode": "art_ai_dev_tools_5e82a313",
+      "toNode": "art_ai_dev_tools_73d331c1",
       "toSide": "left"
     },
     {
-      "id": "edge_cat_9179fbea",
+      "id": "edge_cat_771913bc",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_6773e910",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_7393ba00",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_ea7b324b",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_16c8fa7d",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_808be7cd",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_b84ec8bd",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_1f5e640b",
       "fromNode": "root_daily",
       "fromSide": "right",
       "toNode": "purpose_geopolitics",
       "toSide": "left"
     },
     {
-      "id": "edge_art_5111dbce",
+      "id": "edge_art_5e5917f3",
       "fromNode": "purpose_geopolitics",
       "fromSide": "right",
-      "toNode": "art_geopolitics_05e63cef",
+      "toNode": "art_geopolitics_c0a67a90",
       "toSide": "left"
     },
     {
-      "id": "edge_art_09876bb2",
+      "id": "edge_art_e21f57ff",
       "fromNode": "purpose_geopolitics",
       "fromSide": "right",
-      "toNode": "art_geopolitics_5cf2ba96",
+      "toNode": "art_geopolitics_9dab605a",
       "toSide": "left"
     },
     {
-      "id": "edge_art_7fe86915",
+      "id": "edge_art_64164e78",
       "fromNode": "purpose_geopolitics",
       "fromSide": "right",
-      "toNode": "art_geopolitics_0e24450a",
+      "toNode": "art_geopolitics_0d37eb16",
       "toSide": "left"
     }
   ]
