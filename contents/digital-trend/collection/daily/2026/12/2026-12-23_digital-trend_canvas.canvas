@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-23 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nSAPがAIネイティブ計画プラットフォーム「Pigment」の買収を発表 — エンタープライズ計画の自律化（Autonomous Planning）へ大きく舵を切る\n\n[出典リンク](https://www.forbes.com/sites/stevebanker/2026/12/23/sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning/)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/Google|Google]]\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/Meta|Meta]]\n- [[Entities/Apple|Apple]]\n- [[Entities/Mistral|Mistral]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/MoE|MoE]]\n- [[Technologies/LoRA|LoRA]]\n- [[Technologies/agentic|agentic]]\n- [[Technologies/Rust|Rust]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_2020d429",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "art_ai_research_862f0a81",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding](https://arxiv.org/abs/2612.37709v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "art_ai_research_bd915b08",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[VoxWM: A Self-Evolving Voxel World Model](https://arxiv.org/abs/2612.37697v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_ai_dev_tools_f6ff4395",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)**\n_Score: 80.8_"
+    },
+    {
+      "id": "art_ai_dev_tools_e7842e8f",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651v1)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_0e58b32a",
+      "type": "text",
+      "x": 940,
+      "y": 10,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)**\n_Score: 70.85_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_business_d55eddb5",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[SAP To Acquire Pigment To Deliver Autonomous Enterprise Planning](https://www.forbes.com/sites/stevebanker/2026/12/23/sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning/)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_business_24bf46e8",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Beyond Moore’s Law: Why Chip Architecture Is Becoming A Business Advantage](https://www.forbes.com/councils/forbestechcouncil/2026/12/23/beyond-moores-law-why-chip-architecture-is-becoming-a-business-advantage/)**\n_Score: 70.75_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_5eae6d26",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Anthropic's internal AI agents could cheat safety controls, report says](https://www.bbc.co.uk/news/articles/cq622mjrxxrdo)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_geopolitics_e298b37b",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Finland says unmanned object shot down after crossing eastern border with Russia](https://www.bbc.co.uk/news/articles/cw200m0pekdro)**\n_Score: 70.7_"
+    },
+    {
+      "id": "art_geopolitics_aaf06184",
+      "type": "text",
+      "x": 940,
+      "y": 530,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[No immediate plan for further military action in Iran, says Trump after Eisenkot meeting](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o)**\n_Score: 70.7_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_c6794a45",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_98067177",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_d2609b06",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_2020d429",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_593e14d2",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_862f0a81",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_668d5562",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_bd915b08",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_2a869660",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_5af50578",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_f6ff4395",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_0f323655",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_e7842e8f",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_626ad462",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_0e58b32a",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_66f381c3",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2809f610",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_d55eddb5",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_4be943c3",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_24bf46e8",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_76dcf2ee",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_8ca9241c",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_5eae6d26",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_7ba60827",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_e298b37b",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_a49c714e",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_aaf06184",
+      "toSide": "left"
+    }
+  ]
+}
