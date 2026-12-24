@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-24 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nNVIDIAが「フロンティアAIモデル企業」へ転換を宣言：オープンウェイト展開と垂直統合ビジネスモデルの衝撃\n\n[出典リンク](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/OpenAI|OpenAI]]\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/Mistral|Mistral]]\n- [[Entities/Hugging Face|Hugging Face]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/RAG|RAG]]\n- [[Technologies/LoRA|LoRA]]\n- [[Technologies/chain-of-thought|chain-of-thought]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_8df842f9",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_ai_research_7421a04d",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](https://arxiv.org/abs/2612.39754v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "art_ai_research_7cef712e",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](https://arxiv.org/abs/2612.39749v1)**\n_Score: 80.95_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_ai_dev_tools_67660f01",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[anthropics/skills](https://github.com/anthropics/skills)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_6b3743df",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[confident-ai/deepeval](https://github.com/confident-ai/deepeval)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_31bf38d3",
+      "type": "text",
+      "x": 940,
+      "y": 10,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Thysrael/Horizon](https://github.com/Thysrael/Horizon)**\n_Score: 70.85_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_business_93f932cd",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)**\n_Score: 90.9_"
+    },
+    {
+      "id": "art_business_bdcc1996",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[10 AI Trends That Defined 2026 And Reshaped The Tech Industry](https://www.forbes.com/sites/janakirammsv/2026/12/24/10-ai-trends-that-defined-2026-and-reshaped-the-tech-industry/)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_business_44e2ae54",
+      "type": "text",
+      "x": 940,
+      "y": 270,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Is AI Reducing Enterprise Costs? The Hidden Economics Of AI Agents](https://www.forbes.com/sites/peterbendorsamuel/2026/12/24/is-ai-reducing-enterprise-costs-the-hidden-economics-of-ai-agents/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_geopolitics_ae0f57d0",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[US and China agree to extend trade truce by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o)**\n_Score: 90.95_"
+    },
+    {
+      "id": "art_geopolitics_4d976cd5",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)**\n_Score: 80.9_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_d61a77ad",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_a9b25498",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_caed3676",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_8df842f9",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_4d1befc3",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_7421a04d",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_ade45079",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_7cef712e",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_7c5dc0d3",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_ed927d24",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_67660f01",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_facc3787",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_6b3743df",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_38f8beff",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_31bf38d3",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_91d4139a",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_91b34dbd",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_93f932cd",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_ebe3ad31",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_bdcc1996",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_02f86504",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_44e2ae54",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_392de39a",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_372c5de5",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_ae0f57d0",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_db0fc7ac",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_4d976cd5",
+      "toSide": "left"
+    }
+  ]
+}
