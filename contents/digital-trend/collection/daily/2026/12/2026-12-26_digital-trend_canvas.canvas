@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-26 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nSuperintelligence 1: わずか72.9MパラメータでGPT-3を凌駕する極小フロンティア推論モデルが登場\n\n[出典リンク](https://github.com/CyberTofue/Superintelligence-1)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/Meta|Meta]]\n- [[Entities/Microsoft|Microsoft]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]\n- [[Technologies/BERT|BERT]]\n- [[Technologies/RAG|RAG]]\n- [[Technologies/chain-of-thought|chain-of-thought]]\n- [[Technologies/TypeScript|TypeScript]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_f0f383bb",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)**\n_Score: 90.95_"
+    },
+    {
+      "id": "art_ai_research_2293f509",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_ai_research_fb1b23e5",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent](https://arxiv.org/abs/2612.41420v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **4件**"
+    },
+    {
+      "id": "art_ai_dev_tools_d722f1a6",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[microsoft/graphrag](https://github.com/microsoft/graphrag)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_d1af871c",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_80ff4264",
+      "type": "text",
+      "x": 940,
+      "y": 10,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)**\n_Score: 70.9_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_business_a7501f66",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Still No Signs of The Great AI Job Apocalypse](https://www.forbes.com/sites/joemckendrick/2026/12/26/still-no-signs-of-the-great-ai-job-apocalypse/)**\n_Score: 70.85_"
+    },
+    {
+      "id": "art_business_61ac5c26",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Meta Signed For 20 Years Of Power. Who Pays For The Other 12?](https://www.forbes.com/sites/guneyyildiz/2026/12/26/meta-signed-for-20-years-of-power-who-pays-for-the-other-12/)**\n_Score: 70.8_"
+    },
+    {
+      "id": "art_business_4e3fa0d3",
+      "type": "text",
+      "x": 940,
+      "y": 270,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[The AI Boom Made 2026 The Year Your Gadgets Got More Expensive](https://www.forbes.com/sites/anishasircar/2026/12/26/the-ai-boom-made-2026-the-year-your-gadgets-got-more-expensive/)**\n_Score: 70.8_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_geopolitics_8c5f53f1",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Why are tensions high between the US and Cuba right now?](https://www.bbc.co.uk/news/articles/c6vggln8l99do)**\n_Score: 70.7_"
+    },
+    {
+      "id": "art_geopolitics_6315a215",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Al Jazeera network banned from operating in Pakistan](https://www.bbc.co.uk/news/articles/cqz00rxr929lo)**\n_Score: 60.5_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_07f9d1a0",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_0804eb8d",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_1be5d405",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_f0f383bb",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_14c5e342",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_2293f509",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_d8241be5",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_fb1b23e5",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_ceca66c5",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_534f0367",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_d722f1a6",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_9682835f",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_d1af871c",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_160a699d",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_80ff4264",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_bb447189",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_aa6d4849",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_a7501f66",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_247ab158",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_61ac5c26",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_6c384322",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_4e3fa0d3",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_41566e61",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_e07da3dd",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_8c5f53f1",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_6e81ae29",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_6315a215",
+      "toSide": "left"
+    }
+  ]
+}
