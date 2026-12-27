@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-27 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nNvidia製AIチップが世界のEUV露光キャパシティの6〜9%を占有：2023年の1%から急拡大\n\n[出典リンク](https://www.bbc.co.uk/news/articles/crz99gl7dpdzo)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/Microsoft|Microsoft]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/AWS|AWS]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/attention|attention]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_ai_research_ca1d38b6",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[NVIDIA/warp](https://github.com/NVIDIA/warp)**\n_Score: 60.7_"
+    },
+    {
+      "id": "art_ai_research_cef04e4f",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Finite Groups have no Nontrivial Periodic Automorphism Towers](https://arxiv.org/abs/2612.41408v1)**\n_Score: 50.85_"
+    },
+    {
+      "id": "art_ai_research_8bbbec79",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Distance based feature selection for microRNA-cancer classification](https://arxiv.org/abs/2612.41404v1)**\n_Score: 50.8_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_ai_dev_tools_664379ac",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)**\n_Score: 70.95_"
+    },
+    {
+      "id": "art_ai_dev_tools_edf78273",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[microsoft/agent-lightning](https://github.com/microsoft/agent-lightning)**\n_Score: 70.95_"
+    },
+    {
+      "id": "art_ai_dev_tools_c22802e1",
+      "type": "text",
+      "x": 940,
+      "y": 10,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)**\n_Score: 60.9_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_business_d025b342",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_business_16f3d298",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)**\n_Score: 50.7_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_4f131792",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC](https://www.bbc.co.uk/news/articles/crz99gl7dpdzo)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_geopolitics_4d039235",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[US ambassador says Cuba's regime is 'shaky' as military activity draws attention](https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_geopolitics_29dc938a",
+      "type": "text",
+      "x": 940,
+      "y": 530,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Two women killed by intercepted Houthi missile debris in Riyadh, officials say](https://www.bbc.co.uk/news/articles/cmrllk3glgp1o)**\n_Score: 70.9_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_dc02558e",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_b02d860f",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_b62b0631",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_ca1d38b6",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_d97f0010",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_cef04e4f",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_631c4a44",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_8bbbec79",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_8cca0645",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_bfb7afe5",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_664379ac",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c64a4838",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_edf78273",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_7392e021",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_c22802e1",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_3dc176e2",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_419c37b4",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_d025b342",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_b553d7e5",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_16f3d298",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_7b756d9d",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_a4a56c0b",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_4f131792",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_53ae22ce",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_4d039235",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_e3d8c3bb",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_29dc938a",
+      "toSide": "left"
+    }
+  ]
+}
