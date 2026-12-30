@@ -1,116 +1,131 @@
 {
-  "run_id": "eba4a528-f8bd-4072-81f5-57dc5f298278",
+  "run_id": "3fe89a11-eab3-4dc0-b43d-270cb88329e8",
   "date": "2026-12-29",
-  "started_at": "2026-12-29T02:05:32.131Z",
-  "articles_ingested": 67,
-  "articles_skipped_evaluated": 12,
-  "articles_scored": 11,
-  "articles_selected": 9,
+  "started_at": "2026-12-29T23:56:39.863Z",
+  "articles_ingested": 84,
+  "articles_skipped_evaluated": 4,
+  "articles_scored": 16,
+  "articles_selected": 11,
   "articles_by_purpose": {
-    "🌍 政治・地政学": 3,
-    "🔬 AI・LLM 研究": 2,
-    "💼 ビジネス動向": 1,
-    "🛠️ 開発ツール・IDE統合": 2
+    "🔬 AI・LLM 研究": 5,
+    "🛠️ 開発ツール・IDE統合": 2,
+    "🌍 政治・地政学": 2,
+    "💼 ビジネス動向": 2
   },
   "llm_calls": [
     {
       "phase": "triage",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 4532,
-      "output_tokens": 3386,
-      "latency_ms": 5789,
-      "estimated_cost_usd": 0.009825
+      "input_tokens": 5852,
+      "output_tokens": 3208,
+      "latency_ms": 4875,
+      "estimated_cost_usd": 0.009776
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 1540,
-      "output_tokens": 221,
-      "latency_ms": 1402,
-      "estimated_cost_usd": 0.001015
+      "input_tokens": 582,
+      "output_tokens": 271,
+      "latency_ms": 857,
+      "estimated_cost_usd": 0.000852
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 449,
-      "output_tokens": 69,
-      "latency_ms": 782,
-      "estimated_cost_usd": 0.000307
+      "input_tokens": 574,
+      "output_tokens": 172,
+      "latency_ms": 743,
+      "estimated_cost_usd": 0.000602
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 2658,
-      "output_tokens": 186,
-      "latency_ms": 2019,
-      "estimated_cost_usd": 0.001262
+      "input_tokens": 328,
+      "output_tokens": 121,
+      "latency_ms": 816,
+      "estimated_cost_usd": 0.000401
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 2103,
-      "output_tokens": 154,
-      "latency_ms": 1755,
-      "estimated_cost_usd": 0.001016
+      "input_tokens": 309,
+      "output_tokens": 134,
+      "latency_ms": 703,
+      "estimated_cost_usd": 0.000428
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 347,
-      "output_tokens": 129,
-      "latency_ms": 2923,
-      "estimated_cost_usd": 0.000427
+      "input_tokens": 367,
+      "output_tokens": 168,
+      "latency_ms": 764,
+      "estimated_cost_usd": 0.00053
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 1250,
+      "input_tokens": 602,
       "output_tokens": 233,
-      "latency_ms": 1197,
-      "estimated_cost_usd": 0.000958
+      "latency_ms": 910,
+      "estimated_cost_usd": 0.000763
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 2323,
-      "output_tokens": 181,
-      "latency_ms": 1957,
-      "estimated_cost_usd": 0.001149
+      "input_tokens": 566,
+      "output_tokens": 276,
+      "latency_ms": 921,
+      "estimated_cost_usd": 0.00086
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 1775,
-      "output_tokens": 209,
-      "latency_ms": 3584,
-      "estimated_cost_usd": 0.001055
+      "input_tokens": 660,
+      "output_tokens": 284,
+      "latency_ms": 922,
+      "estimated_cost_usd": 0.000908
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 2854,
-      "output_tokens": 203,
-      "latency_ms": 968,
-      "estimated_cost_usd": 0.001364
+      "input_tokens": 374,
+      "output_tokens": 151,
+      "latency_ms": 860,
+      "estimated_cost_usd": 0.00049
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 344,
+      "output_tokens": 187,
+      "latency_ms": 928,
+      "estimated_cost_usd": 0.000571
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 338,
+      "output_tokens": 135,
+      "latency_ms": 866,
+      "estimated_cost_usd": 0.000439
     },
     {
       "phase": "reduce",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 2039,
-      "output_tokens": 1667,
-      "latency_ms": 5969,
-      "estimated_cost_usd": 0.004779
+      "input_tokens": 2578,
+      "output_tokens": 2004,
+      "latency_ms": 5634,
+      "estimated_cost_usd": 0.005783
     }
   ],
   "total_tokens": {
-    "input": 21870,
-    "output": 6638
+    "input": 13474,
+    "output": 7344
   },
-  "total_cost_usd": 0.023157000000000004,
+  "total_cost_usd": 0.022402999999999996,
   "errors": [
     "Source \"VentureBeat\": Failed to fetch RSS feed [VentureBeat]: Status code 429",
-    "Source \"Newsweek World\": Failed to fetch RSS feed [Newsweek World]: Status code 406",
-    "Map failed for https://twitter.com/addyosmani/status/2137276318526148657: Map response contained no usable facts",
+    "Source \"Newsweek World\": Failed to fetch RSS feed [Newsweek World]: Status code 404",
     "[reduce] google/latest-flash: {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
   ],
   "sources_status": [
@@ -167,21 +182,21 @@
       "name": "arXiv AI Papers",
       "type": "arxiv",
       "status": "ok",
-      "article_count": 7,
+      "article_count": 15,
       "failure_streak": 0
     },
     {
       "name": "Hacker News Top Stories",
       "type": "hackernews",
       "status": "ok",
-      "article_count": 18,
+      "article_count": 10,
       "failure_streak": 0
     },
     {
       "name": "GitHub Trending (Python)",
       "type": "github_trending",
       "status": "ok",
-      "article_count": 5,
+      "article_count": 8,
       "failure_streak": 0
     },
     {
@@ -205,13 +220,13 @@
       "status": "error",
       "article_count": 0,
       "failure_streak": 14,
-      "error_message": "Failed to fetch RSS feed [Newsweek World]: Status code 406"
+      "error_message": "Failed to fetch RSS feed [Newsweek World]: Status code 404"
     },
     {
       "name": "BBC News World",
       "type": "rss",
       "status": "ok",
-      "article_count": 21,
+      "article_count": 27,
       "failure_streak": 0
     },
     {
@@ -223,9 +238,9 @@
     }
   ],
   "extraction": {
-    "attempted": 16,
-    "failed": 0,
-    "fallback": 6
+    "attempted": 30,
+    "failed": 1,
+    "fallback": 29
   },
   "prompts": {
     "triage": "triage_v1.md@e1c77255",
@@ -234,18 +249,18 @@
   },
   "triage": {
     "status": "ok",
-    "candidates": 67,
-    "kept": 16,
-    "dropped_irrelevant": 42,
-    "dropped_duplicate": 9,
-    "dropped_over_limit": 0,
+    "candidates": 84,
+    "kept": 30,
+    "dropped_irrelevant": 36,
+    "dropped_duplicate": 5,
+    "dropped_over_limit": 13,
     "batches": 1
   },
-  "map_attempted": 9,
-  "map_succeeded": 8,
-  "quality_score": 100,
+  "map_attempted": 11,
+  "map_succeeded": 11,
+  "quality_score": 98.71428571428571,
   "run_status": "success",
   "status_reasons": [],
-  "finished_at": "2026-12-29T02:14:23.759Z",
-  "duration_ms": 531628
+  "finished_at": "2026-12-30T00:02:34.290Z",
+  "duration_ms": 354427
 }
