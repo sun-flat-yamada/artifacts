@@ -1,0 +1,187 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2026-12-31 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nNVIDIAがAIエージェント向け静的セキュリティスキャナー「SkillSpector」を公開 —— MCPやClaude Codeのサプライチェーン攻撃を事前遮断\n\n[出典リンク](https://github.com/NVIDIA/SkillSpector)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **1件**"
+    },
+    {
+      "id": "art_ai_research_e86155fe",
+      "type": "text",
+      "x": 940,
+      "y": -320,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[AI Just Automated The Hardest Step In Phage Therapy](https://www.forbes.com/sites/johndrake/2026/12/30/ai-just-automated-the-hardest-step-in-phage-therapy/)**\n_Score: 70.9_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_ai_dev_tools_b1afef60",
+      "type": "text",
+      "x": 940,
+      "y": -60,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_d6ad8128",
+      "type": "text",
+      "x": 940,
+      "y": 40,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[7 Actions To Take Before Handing Over More Control To AI Agents](https://www.forbes.com/sites/joemckendrick/2026/12/30/7-actions-to-take-before-handing-over-more-control-to-ai-agents/)**\n_Score: 60.8_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 260,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_cf200274",
+      "type": "text",
+      "x": 940,
+      "y": 200,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Why has the US attacked Cuba and what could happen next?](https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638)**\n_Score: 70.85_"
+    },
+    {
+      "id": "art_geopolitics_e78937b0",
+      "type": "text",
+      "x": 940,
+      "y": 300,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Foreign Government Interest Grows in U.S. Small Modal Nuclear Reactors](https://www.forbes.com/sites/noelfletcher/2026/12/30/foreign-government-interest-grows-in-us-small-modal-nuclear-reactors/)**\n_Score: 60.65_"
+    },
+    {
+      "id": "art_geopolitics_479b9dbe",
+      "type": "text",
+      "x": 940,
+      "y": 400,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack](https://www.bbc.co.uk/news/articles/c9gkkg7pr32no)**\n_Score: 50.75_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_4be0b9be",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_6b3cb631",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c5581645",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_e86155fe",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_4e3b94d2",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_e0a19bab",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_b1afef60",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_d6fd96b3",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_d6ad8128",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_e3b6733f",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_0dfb2ce8",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_cf200274",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_986aa2d3",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_e78937b0",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c0809c47",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_479b9dbe",
+      "toSide": "left"
+    }
+  ]
+}
