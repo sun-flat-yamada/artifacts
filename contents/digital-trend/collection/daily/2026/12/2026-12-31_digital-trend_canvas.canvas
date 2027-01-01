@@ -8,7 +8,7 @@
       "width": 440,
       "height": 220,
       "color": "1",
-      "text": "# 📅 2026-12-31 デイリートレンド\n\n**🔥 本日の最重要ニュース**\nNVIDIAがAIエージェント向け静的セキュリティスキャナー「SkillSpector」を公開 —— MCPやClaude Codeのサプライチェーン攻撃を事前遮断\n\n[出典リンク](https://github.com/NVIDIA/SkillSpector)"
+      "text": "# 📅 2026-12-31 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n米国の対イラン軍事作戦検討と中東緊迫化：原油急騰がデータセンターとクラウドインフラに突きつけるエネルギー危機\n\n[出典リンク](https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko)"
     },
     {
       "id": "entities_summary",
@@ -18,102 +18,162 @@
       "width": 380,
       "height": 320,
       "color": "3",
-      "text": "### 🏢 注目企業\n- [[Entities/Anthropic|Anthropic]]\n- [[Entities/NVIDIA|NVIDIA]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]"
+      "text": "### 🏢 注目企業\n- [[Entities/Google|Google]]\n- [[Entities/Microsoft|Microsoft]]\n- [[Entities/AWS|AWS]]\n\n"
     },
     {
       "id": "purpose_ai_research",
       "type": "text",
       "x": 540,
-      "y": -260,
+      "y": -390,
       "width": 320,
       "height": 180,
       "color": "4",
-      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **1件**"
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
     },
     {
-      "id": "art_ai_research_e86155fe",
+      "id": "art_ai_research_b9321e4f",
       "type": "text",
       "x": 940,
-      "y": -320,
+      "y": -450,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[AI Just Automated The Hardest Step In Phage Therapy](https://www.forbes.com/sites/johndrake/2026/12/30/ai-just-automated-the-hardest-step-in-phage-therapy/)**\n_Score: 70.9_"
+      "text": "**[Grok 5](https://spacexsi.com/news/grok-5)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_ai_research_aff5ea76",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Three Breakthroughs That Made 2026 The Year Biology Became A Design Problem](https://www.forbes.com/sites/johndrake/2026/12/31/three-breakthroughs-that-made-2026-the-year-biology-became-a-design-problem/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_ai_research_4d904fd6",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)**\n_Score: 80.8_"
     },
     {
       "id": "purpose_ai_dev_tools",
       "type": "text",
       "x": 540,
-      "y": 0,
+      "y": -130,
       "width": 320,
       "height": 180,
       "color": "4",
       "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **2件**"
     },
     {
-      "id": "art_ai_dev_tools_b1afef60",
+      "id": "art_ai_dev_tools_b5f8fd5f",
       "type": "text",
       "x": 940,
-      "y": -60,
+      "y": -190,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)**\n_Score: 70.9_"
+      "text": "**[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)**\n_Score: 70.85_"
     },
     {
-      "id": "art_ai_dev_tools_d6ad8128",
+      "id": "art_ai_dev_tools_69a67d00",
       "type": "text",
       "x": 940,
-      "y": 40,
+      "y": -90,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[7 Actions To Take Before Handing Over More Control To AI Agents](https://www.forbes.com/sites/joemckendrick/2026/12/30/7-actions-to-take-before-handing-over-more-control-to-ai-agents/)**\n_Score: 60.8_"
+      "text": "**[Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)**\n_Score: 70.8_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_business_191d6610",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[12 Predictions For 2027, The Year AI Has To Pay Its Bills](https://www.forbes.com/sites/markminevich/2026/12/30/12-predictions-for-2027-the-year-ai-has-to-pay-its-bills/)**\n_Score: 80.85_"
+    },
+    {
+      "id": "art_business_3f19708e",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Snapchat owner agrees to pay up to $500m in US child safety settlement](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo)**\n_Score: 70.8_"
+    },
+    {
+      "id": "art_business_ea5ea6af",
+      "type": "text",
+      "x": 940,
+      "y": 270,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio](https://www.bbc.co.uk/news/articles/c6877pgrel7jo)**\n_Score: 70.8_"
     },
     {
       "id": "purpose_geopolitics",
       "type": "text",
       "x": 540,
-      "y": 260,
+      "y": 390,
       "width": 320,
       "height": 180,
       "color": "4",
       "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
     },
     {
-      "id": "art_geopolitics_cf200274",
+      "id": "art_geopolitics_6a5c1ccc",
       "type": "text",
       "x": 940,
-      "y": 200,
+      "y": 330,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[Why has the US attacked Cuba and what could happen next?](https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638)**\n_Score: 70.85_"
+      "text": "**[Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes](https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko)**\n_Score: 90.9_"
     },
     {
-      "id": "art_geopolitics_e78937b0",
+      "id": "art_geopolitics_e1513045",
       "type": "text",
       "x": 940,
-      "y": 300,
+      "y": 430,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[Foreign Government Interest Grows in U.S. Small Modal Nuclear Reactors](https://www.forbes.com/sites/noelfletcher/2026/12/30/foreign-government-interest-grows-in-us-small-modal-nuclear-reactors/)**\n_Score: 60.65_"
+      "text": "**[Trump signs legislation to ban Chinese cars from US market](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o)**\n_Score: 80.9_"
     },
     {
-      "id": "art_geopolitics_479b9dbe",
+      "id": "art_geopolitics_0be44b1a",
       "type": "text",
       "x": 940,
-      "y": 400,
+      "y": 530,
       "width": 380,
       "height": 85,
       "color": "6",
-      "text": "**[Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack](https://www.bbc.co.uk/news/articles/c9gkkg7pr32no)**\n_Score: 50.75_"
+      "text": "**[Trump raises US auto tariffs on Canada in trade war escalation](https://www.bbc.co.uk/news/articles/cxr556j571y1o)**\n_Score: 80.85_"
     }
   ],
   "edges": [
     {
-      "id": "edge_ent_4be0b9be",
+      "id": "edge_ent_6c2254a3",
       "fromNode": "entities_summary",
       "fromSide": "right",
       "toNode": "root_daily",
@@ -121,66 +181,108 @@
       "label": "関連エンティティ"
     },
     {
-      "id": "edge_cat_6b3cb631",
+      "id": "edge_cat_6dccf1da",
       "fromNode": "root_daily",
       "fromSide": "right",
       "toNode": "purpose_ai_research",
       "toSide": "left"
     },
     {
-      "id": "edge_art_c5581645",
+      "id": "edge_art_fb3a0b51",
       "fromNode": "purpose_ai_research",
       "fromSide": "right",
-      "toNode": "art_ai_research_e86155fe",
+      "toNode": "art_ai_research_b9321e4f",
       "toSide": "left"
     },
     {
-      "id": "edge_cat_4e3b94d2",
+      "id": "edge_art_13abf1aa",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_aff5ea76",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_4826beee",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_4d904fd6",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_e6049a8a",
       "fromNode": "root_daily",
       "fromSide": "right",
       "toNode": "purpose_ai_dev_tools",
       "toSide": "left"
     },
     {
-      "id": "edge_art_e0a19bab",
+      "id": "edge_art_a9150f89",
       "fromNode": "purpose_ai_dev_tools",
       "fromSide": "right",
-      "toNode": "art_ai_dev_tools_b1afef60",
+      "toNode": "art_ai_dev_tools_b5f8fd5f",
       "toSide": "left"
     },
     {
-      "id": "edge_art_d6fd96b3",
+      "id": "edge_art_79dee33b",
       "fromNode": "purpose_ai_dev_tools",
       "fromSide": "right",
-      "toNode": "art_ai_dev_tools_d6ad8128",
+      "toNode": "art_ai_dev_tools_69a67d00",
       "toSide": "left"
     },
     {
-      "id": "edge_cat_e3b6733f",
+      "id": "edge_cat_1281c4ae",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_547f2f76",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_191d6610",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_ebe379b0",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_3f19708e",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_be06916c",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_ea5ea6af",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_0edb34cf",
       "fromNode": "root_daily",
       "fromSide": "right",
       "toNode": "purpose_geopolitics",
       "toSide": "left"
     },
     {
-      "id": "edge_art_0dfb2ce8",
+      "id": "edge_art_cee99b63",
       "fromNode": "purpose_geopolitics",
       "fromSide": "right",
-      "toNode": "art_geopolitics_cf200274",
+      "toNode": "art_geopolitics_6a5c1ccc",
       "toSide": "left"
     },
     {
-      "id": "edge_art_986aa2d3",
+      "id": "edge_art_5c901b02",
       "fromNode": "purpose_geopolitics",
       "fromSide": "right",
-      "toNode": "art_geopolitics_e78937b0",
+      "toNode": "art_geopolitics_e1513045",
       "toSide": "left"
     },
     {
-      "id": "edge_art_c0809c47",
+      "id": "edge_art_3f155f6a",
       "fromNode": "purpose_geopolitics",
       "fromSide": "right",
-      "toNode": "art_geopolitics_479b9dbe",
+      "toNode": "art_geopolitics_0be44b1a",
       "toSide": "left"
     }
   ]

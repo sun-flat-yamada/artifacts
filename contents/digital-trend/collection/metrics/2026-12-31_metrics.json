@@ -1,89 +1,145 @@
 {
-  "run_id": "01b7ae87-518c-4538-8c93-e29ab9fb13a9",
+  "run_id": "1f7b38f3-7240-4ee7-a9ec-1d77e65fb271",
   "date": "2026-12-31",
-  "started_at": "2026-12-31T00:04:41.010Z",
-  "articles_ingested": 74,
-  "articles_skipped_evaluated": 3,
-  "articles_scored": 6,
-  "articles_selected": 6,
+  "started_at": "2026-12-31T23:54:40.945Z",
+  "articles_ingested": 97,
+  "articles_skipped_evaluated": 2,
+  "articles_scored": 23,
+  "articles_selected": 13,
   "articles_by_purpose": {
-    "🛠️ 開発ツール・IDE統合": 2,
-    "🔬 AI・LLM 研究": 1,
-    "🌍 政治・地政学": 3
+    "🌍 政治・地政学": 3,
+    "🔬 AI・LLM 研究": 5,
+    "💼 ビジネス動向": 3,
+    "🛠️ 開発ツール・IDE統合": 2
   },
   "llm_calls": [
     {
       "phase": "triage",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 4937,
-      "output_tokens": 3712,
-      "latency_ms": 7266,
-      "estimated_cost_usd": 0.010761
+      "input_tokens": 6587,
+      "output_tokens": 3668,
+      "latency_ms": 8297,
+      "estimated_cost_usd": 0.011146
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 316,
-      "output_tokens": 109,
-      "latency_ms": 6312,
-      "estimated_cost_usd": 0.000367
+      "input_tokens": 1206,
+      "output_tokens": 249,
+      "latency_ms": 3421,
+      "estimated_cost_usd": 0.000984
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 339,
-      "output_tokens": 156,
-      "latency_ms": 4099,
-      "estimated_cost_usd": 0.000492
+      "input_tokens": 2690,
+      "output_tokens": 257,
+      "latency_ms": 2958,
+      "estimated_cost_usd": 0.00145
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 1361,
-      "output_tokens": 238,
-      "latency_ms": 2797,
-      "estimated_cost_usd": 0.001003
+      "input_tokens": 361,
+      "output_tokens": 205,
+      "latency_ms": 3545,
+      "estimated_cost_usd": 0.000621
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 345,
-      "output_tokens": 133,
-      "latency_ms": 5779,
-      "estimated_cost_usd": 0.000436
+      "input_tokens": 371,
+      "output_tokens": 215,
+      "latency_ms": 3352,
+      "estimated_cost_usd": 0.000649
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 343,
-      "output_tokens": 110,
-      "latency_ms": 1316,
-      "estimated_cost_usd": 0.000378
+      "input_tokens": 2933,
+      "output_tokens": 250,
+      "latency_ms": 1451,
+      "estimated_cost_usd": 0.001505
     },
     {
       "phase": "map",
       "model": "gemini-3.5-flash-lite",
-      "input_tokens": 317,
-      "output_tokens": 142,
-      "latency_ms": 3145,
-      "estimated_cost_usd": 0.00045
+      "input_tokens": 1092,
+      "output_tokens": 199,
+      "latency_ms": 2193,
+      "estimated_cost_usd": 0.000825
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 2651,
+      "output_tokens": 196,
+      "latency_ms": 1117,
+      "estimated_cost_usd": 0.001285
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 3566,
+      "output_tokens": 290,
+      "latency_ms": 3421,
+      "estimated_cost_usd": 0.001795
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 984,
+      "output_tokens": 298,
+      "latency_ms": 1409,
+      "estimated_cost_usd": 0.00104
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1732,
+      "output_tokens": 262,
+      "latency_ms": 975,
+      "estimated_cost_usd": 0.001175
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1560,
+      "output_tokens": 195,
+      "latency_ms": 1255,
+      "estimated_cost_usd": 0.000956
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 2929,
+      "output_tokens": 305,
+      "latency_ms": 1178,
+      "estimated_cost_usd": 0.001641
+    },
+    {
+      "phase": "map",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1005,
+      "output_tokens": 250,
+      "latency_ms": 1238,
+      "estimated_cost_usd": 0.000927
     },
     {
       "phase": "reduce",
       "model": "gemini-3.8-flash",
-      "input_tokens": 1549,
-      "output_tokens": 1830,
-      "latency_ms": 166811,
-      "estimated_cost_usd": 0.008024
+      "input_tokens": 3346,
+      "output_tokens": 607,
+      "latency_ms": 132781,
+      "estimated_cost_usd": 0.004786
     }
   ],
   "total_tokens": {
-    "input": 9507,
-    "output": 6430
+    "input": 33013,
+    "output": 7446
   },
-  "total_cost_usd": 0.021911,
+  "total_cost_usd": 0.030785,
   "errors": [
-    "Source \"arXiv AI Papers\": arXiv fetch failed: Request failed with status code 429",
     "Source \"VentureBeat\": Failed to fetch RSS feed [VentureBeat]: Status code 429",
     "Source \"Newsweek World\": Failed to fetch RSS feed [Newsweek World]: Status code 406"
   ],
@@ -140,23 +196,22 @@
     {
       "name": "arXiv AI Papers",
       "type": "arxiv",
-      "status": "error",
-      "article_count": 0,
-      "failure_streak": 1,
-      "error_message": "arXiv fetch failed: Request failed with status code 429"
+      "status": "ok",
+      "article_count": 15,
+      "failure_streak": 0
     },
     {
       "name": "Hacker News Top Stories",
       "type": "hackernews",
       "status": "ok",
-      "article_count": 16,
+      "article_count": 14,
       "failure_streak": 0
     },
     {
       "name": "GitHub Trending (Python)",
       "type": "github_trending",
       "status": "ok",
-      "article_count": 6,
+      "article_count": 7,
       "failure_streak": 0
     },
     {
@@ -186,21 +241,21 @@
       "name": "BBC News World",
       "type": "rss",
       "status": "ok",
-      "article_count": 27,
+      "article_count": 36,
       "failure_streak": 0
     },
     {
       "name": "The Conversation Global",
       "type": "rss",
       "status": "ok",
-      "article_count": 3,
+      "article_count": 2,
       "failure_streak": 0
     }
   ],
   "extraction": {
-    "attempted": 17,
-    "failed": 3,
-    "fallback": 14
+    "attempted": 30,
+    "failed": 1,
+    "fallback": 8
   },
   "prompts": {
     "triage": "triage_v1.md@e1c77255",
@@ -209,18 +264,18 @@
   },
   "triage": {
     "status": "ok",
-    "candidates": 74,
-    "kept": 17,
-    "dropped_irrelevant": 51,
-    "dropped_duplicate": 6,
-    "dropped_over_limit": 0,
+    "candidates": 97,
+    "kept": 30,
+    "dropped_irrelevant": 37,
+    "dropped_duplicate": 8,
+    "dropped_over_limit": 22,
     "batches": 1
   },
-  "map_attempted": 6,
-  "map_succeeded": 6,
-  "quality_score": 100,
+  "map_attempted": 13,
+  "map_succeeded": 13,
+  "quality_score": 74.85714285714286,
   "run_status": "success",
   "status_reasons": [],
-  "finished_at": "2026-12-31T00:15:09.973Z",
-  "duration_ms": 628963
+  "finished_at": "2027-01-01T00:03:50.445Z",
+  "duration_ms": 549500
 }
