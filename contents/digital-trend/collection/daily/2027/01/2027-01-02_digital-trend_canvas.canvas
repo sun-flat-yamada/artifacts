@@ -1,0 +1,289 @@
+{
+  "nodes": [
+    {
+      "id": "root_daily",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 440,
+      "height": 220,
+      "color": "1",
+      "text": "# 📅 2027-01-02 デイリートレンド\n\n**🔥 本日の最重要ニュース**\n[米議会、オープンソースAIモデルの規制を強化する「TRACE法」を提出 — 業界から猛反発](https://www.forbes.com/sites/lanceeliot/2027/01/01/congress-tries-to-tighten-control-over-ai-open-source-models-via-trace-act-and-ignites-intense-fury/)\n\n[出典リンク](https://www.forbes.com/sites/lanceeliot/2027/01/01/congress-tries-to-tighten-control-over-ai-open-source-models-via-trace-act-and-ignites-intense-fury/)"
+    },
+    {
+      "id": "entities_summary",
+      "type": "text",
+      "x": -480,
+      "y": -50,
+      "width": 380,
+      "height": 320,
+      "color": "3",
+      "text": "### 🏢 注目企業\n- [[Entities/Meta|Meta]]\n- [[Entities/GitHub|GitHub]]\n\n### ⚙️ 注目技術\n- [[Technologies/LLM|LLM]]\n- [[Technologies/GPT|GPT]]\n- [[Technologies/LoRA|LoRA]]"
+    },
+    {
+      "id": "purpose_ai_research",
+      "type": "text",
+      "x": 540,
+      "y": -390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🔬 AI・LLM 研究\n\n収集件数: **5件**"
+    },
+    {
+      "id": "art_ai_research_17d015b0",
+      "type": "text",
+      "x": 940,
+      "y": -450,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](https://arxiv.org/abs/2612.51184v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "art_ai_research_9e705504",
+      "type": "text",
+      "x": 940,
+      "y": -350,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning](https://arxiv.org/abs/2612.51130v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "art_ai_research_08a11436",
+      "type": "text",
+      "x": 940,
+      "y": -250,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122v1)**\n_Score: 70.95_"
+    },
+    {
+      "id": "purpose_ai_dev_tools",
+      "type": "text",
+      "x": 540,
+      "y": -130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🛠️ 開発ツール・IDE統合\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_ai_dev_tools_be124e1d",
+      "type": "text",
+      "x": 940,
+      "y": -190,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)**\n_Score: 70.9_"
+    },
+    {
+      "id": "art_ai_dev_tools_18781538",
+      "type": "text",
+      "x": 940,
+      "y": -90,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[zhayujie/CowAgent](https://github.com/zhayujie/CowAgent)**\n_Score: 60.85_"
+    },
+    {
+      "id": "art_ai_dev_tools_49ed14df",
+      "type": "text",
+      "x": 940,
+      "y": 10,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)**\n_Score: 60.8_"
+    },
+    {
+      "id": "purpose_business",
+      "type": "text",
+      "x": 540,
+      "y": 130,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 💼 ビジネス動向\n\n収集件数: **2件**"
+    },
+    {
+      "id": "art_business_b011eba7",
+      "type": "text",
+      "x": 940,
+      "y": 70,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Woolworths says cyber-attack cost the Australian supermarket giant $647m](https://www.bbc.co.uk/news/articles/cm933gg8dwl2o)**\n_Score: 60.7_"
+    },
+    {
+      "id": "art_business_5b135cba",
+      "type": "text",
+      "x": 940,
+      "y": 170,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Women's Health Startups Pay A Visibility Tax Investors Misread](https://www.forbes.com/sites/geristengel/2027/01/01/womens-health-startups-pay-a-visibility-tax-investors-misread/)**\n_Score: 50.75_"
+    },
+    {
+      "id": "purpose_geopolitics",
+      "type": "text",
+      "x": 540,
+      "y": 390,
+      "width": 320,
+      "height": 180,
+      "color": "4",
+      "text": "## 🌍 政治・地政学\n\n収集件数: **3件**"
+    },
+    {
+      "id": "art_geopolitics_64676159",
+      "type": "text",
+      "x": 940,
+      "y": 330,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Congress Tries To Tighten Control Over AI Open-Source Models Via TRACE Act And Ignites Intense Fury](https://www.forbes.com/sites/lanceeliot/2027/01/01/congress-tries-to-tighten-control-over-ai-open-source-models-via-trace-act-and-ignites-intense-fury/)**\n_Score: 80.9_"
+    },
+    {
+      "id": "art_geopolitics_b7c76ac3",
+      "type": "text",
+      "x": 940,
+      "y": 430,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Why has the US banned Chinese cars?](https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o)**\n_Score: 70.85_"
+    },
+    {
+      "id": "art_geopolitics_bdbc1d58",
+      "type": "text",
+      "x": 940,
+      "y": 530,
+      "width": 380,
+      "height": 85,
+      "color": "6",
+      "text": "**[Cuba 'will not kneel before the empire', President Díaz-Canel says](https://www.bbc.co.uk/news/articles/c5y448l1mv9ko)**\n_Score: 70.8_"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_ent_faec5895",
+      "fromNode": "entities_summary",
+      "fromSide": "right",
+      "toNode": "root_daily",
+      "toSide": "left",
+      "label": "関連エンティティ"
+    },
+    {
+      "id": "edge_cat_157bf4e3",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_research",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_7b8d20c9",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_17d015b0",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_a3c95c5f",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_9e705504",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_af3c0925",
+      "fromNode": "purpose_ai_research",
+      "fromSide": "right",
+      "toNode": "art_ai_research_08a11436",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_99bac7bf",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_ai_dev_tools",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_c0cd383a",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_be124e1d",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_2f2fa73c",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_18781538",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_41975410",
+      "fromNode": "purpose_ai_dev_tools",
+      "fromSide": "right",
+      "toNode": "art_ai_dev_tools_49ed14df",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_87275a42",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_business",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_8e9d024e",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_b011eba7",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_e8c0b8e7",
+      "fromNode": "purpose_business",
+      "fromSide": "right",
+      "toNode": "art_business_5b135cba",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_cat_dcfa8641",
+      "fromNode": "root_daily",
+      "fromSide": "right",
+      "toNode": "purpose_geopolitics",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_cb83f484",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_64676159",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_e40c33bf",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_b7c76ac3",
+      "toSide": "left"
+    },
+    {
+      "id": "edge_art_881429b0",
+      "fromNode": "purpose_geopolitics",
+      "fromSide": "right",
+      "toNode": "art_geopolitics_bdbc1d58",
+      "toSide": "left"
+    }
+  ]
+}
