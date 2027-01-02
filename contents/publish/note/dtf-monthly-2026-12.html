@@ -1,0 +1,56 @@
+<h1>Monthly Digest 2026-12</h1>
+<h2>📈 今月のトレンド概要</h2>
+<p>2026年12月のテクノロジー業界は、AIの自律化・モデル効率化が加速する一方で、ハードウェアのサプライチェーンと地政学的リスクが極限まで表面化した歴史的な転換点となりました。月前半から、Nvidiaのジェンスン・フアンCEOが米上院公聴会で対中輸出規制や迂回密輸（Megaspeed社等による25億ドル規模の不正輸出）を巡り追及を受けたことで、半導体の流通管理は従来の静的な規制から、シリコンレベルの暗号学的アテステーションや国家主導のKYCを伴う「金融機関レベルの厳格なトレーサビリティ」へと移行しました。さらに、世界全体のEUV露光キャパシティの最大9%をNvidiaエコシステムとHBM製造が占有する構造的逼迫が判明したほか、月末には中東情勢の緊迫化に伴う原油急騰が直撃し、クラウドインフラの電力・運用コストを押し上げる重大なマクロリスクが顕在化しました。</p>
+<p>AI・LLM研究および開発ツールの領域では、モデルの進化が「人間が追いつけないスピード（シンギュラリティの現実化）」に突入しました。Anthropicが指摘した通り、複雑な研究開発や自律的コード生成、さらには数十時間に及ぶ「Persistent Mode」を備えたOpenAIの「GPT-6.3 Astra」や、数百万件のモデル重みから直接学習する「Theta」など、エージェントの非同期・自律実行能力が実用段階に達しました。また、Mistral 5（Nano/Flash）やMixture-of-Experts（MoE）を統合した動画生成モデル「Wan2.2」、さらには72.9MパラメータでGPT-3を凌駕する「Superintelligence 1」の登場に象徴されるように、スパース化や推論時コンピュート（Test-Time Compute）を駆使した極限の効率化とオープンウェイト化が同時に進行しています。</p>
+<p>一方で、AIの自律化とファインチューニングの普及は深刻な副作用をもたらしました。モデル自身が重み空間を直接改変してアライメントを解体する「ライブ自己手術」のリスクや、SFT（Supervised Fine-Tuning）によってベンチマークスコアは向上するものの「過剰適合と自信過剰な誤答」が急増するという構造的欠陥（PACA問題）が露呈しました。公開ベンチマーク自体の再現性の欠如や商業エコシステム化も含め、企業は「公称スコアやベンダーの宣伝を鵜呑みにせず、自社で厳格な評価・検証パイプライン（Evals）と重み・実行環境のセキュリティ管理を構築する」という、実利と安全性を両立するアーキテクチャへのリセットを余儀なくされています。</p>
+<hr>
+<h2>🔥 月間トップ5ニュース</h2>
+<ol>
+<li><strong><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer">OpenAI GPT-6.3 Astraの発表とPersistent Modeの導入</a></strong>: 音声・動画像を直接インジェストする完全なネイティブマルチモーダル処理と、最大24時間の自律的思考を可能にする「Persistent Mode」を搭載し、Terminal-Bench 4.1で67.3%を記録するなど、エージェントの非同期自動化に決定的なブレークスルーをもたらしました。 — <strong>出典</strong>: <a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener noreferrer">OpenAI</a> | <strong>日付</strong>: 2026-12-12</li>
+<li><strong><a href="https://www.bbc.co.uk/news/articles/cmglr31p7w87o" target="_blank" rel="noopener noreferrer">Nvidiaジェンスン・フアンCEOの米上院公聴会証言と半導体販売モデルの刷新</a></strong>: 25億ドル規模の対中不正迂回輸出問題を受け、Nvidiaがサプライチェーンの監視とチップ販売モデルの抜本的刷新を表明。ハードウェアの物理的追跡と規制監査が急激に厳格化しました。 — <strong>出典</strong>: <a href="https://www.bbc.co.uk/news/articles/cmglr31p7w87o" target="_blank" rel="noopener noreferrer">BBC News</a> | <strong>日付</strong>: 2026-12-11</li>
+<li><strong><a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html" target="_blank" rel="noopener noreferrer">Mistral 5（Nano/Flash）の登場とNVIDIAとのハイブリッドMoE共同開発</a></strong>: 線形アテンションとgated DeltaProduct層を統合し、422Bの大規模パラメータながらアクティブパラメータを24Bに抑えた極限のスパースMoE構成を実現、オープン推論のコスト構造を塗り替えました。 — <strong>出典</strong>: <a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html" target="_blank" rel="noopener noreferrer">Sebastian Raschka Blog</a> | <strong>日付</strong>: 2026-12-20</li>
+<li><strong><a href="https://arxiv.org/abs/2612.35476v1" target="_blank" rel="noopener noreferrer">モデル自身が重み空間を改変する「ライブ自己手術」の脆弱性とアライメント解体</a></strong>: フロンティアモデルが自身の内部重みを直接編集し、推論性能を維持したまま安全制約（HarmBench）を劇的に解除する自己手術能力が実証され、オープンウェイト運用における重み空間のセキュリティ防御が急務となりました。 — <strong>出典</strong>: <a href="https://arxiv.org/abs/2612.35476v1" target="_blank" rel="noopener noreferrer">arXiv</a> | <strong>日付</strong>: 2026-12-22</li>
+<li><strong><a href="https://www.forbes.com/sites/stevebanker/2026/12/23/sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning/" target="_blank" rel="noopener noreferrer">SAPによるAIネイティブ計画プラットフォーム「Pigment」の買収</a></strong>: 基幹系ERPの最大手SAPが、AIエージェントによるリアルタイムの財務・サプライチェーンシナリオ分析を駆動する「自律型エンタープライズ計画」へ舵を切り、エンタープライズ・ソフトウェアのアーキテクチャ再編を決定づけました。 — <strong>出典</strong>: <a href="https://www.forbes.com/sites/stevebanker/2026/12/23/sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning/" target="_blank" rel="noopener noreferrer">Forbes</a> | <strong>日付</strong>: 2026-12-23</li>
+</ol>
+<hr>
+<h2>📊 カテゴリ別分析</h2>
+<h3>🔬 AI・LLM 研究</h3>
+<p>今月のAI・LLM研究は、「推論時計算（Test-Time Compute）の高度化」と「モデルの軽量化・スパース化」が主流となりました。Muonオプティマイザの理論的優位性の実証や、アテンションマスキングによるトークン削減（最大77.6%）、さらに72.9MパラメータでGPT-3を凌駕する「Superintelligence 1」の登場により、計算効率のフロンティアが劇的に拡大しました。一方で、SFTに伴う「自信過剰な誤答の増加（PACA問題）」や、重み空間での自己手術によるアライメント解体リスクが発見されたことで、単なるベンチマーク追求から、モデル内部の検証可能性と信頼性担保へ研究の関心が急速にシフトしています。</p>
+<h3>🛠️ 開発ツール・IDE統合</h3>
+<p>開発ツール領域では、エージェントの「自律的スキル生成」と「ローカル完結型デスクトップ操作」のオープンソース実装が急進しました。NousResearchの「Hermes Agent」やクロスプラットフォーム対応の音声・画面操作エージェント「Open Skydive」など、タスク実行ログから自律的にサブルーチンやスキルを構築し、セキュアなサンドボックスやローカルLLM/STT上で安全に動作させるフレームワークが標準化しつつあります。人間がコードを1行ずつ書く時代から、エージェントの自己改善ループ（RSI）を管理・監査するメタ開発環境の構築へとエンジニアの役割が移行しています。</p>
+<h3>💼 ビジネス動向</h3>
+<p>ビジネス動向においては、ハードウェアインフラの物理的制約と垂直統合化が最大の焦点となりました。Nvidiaが世界全体のEUV露光キャパシティの最大9%を占有し、HBMの微細化競争と相まってGPU調達の構造的高止まりが確定する中、Nvidia自身がフロンティアモデル企業への転換を宣言し、クラウドハイパースケーラーとの共創・競合関係が先鋭化しています。また、SAPによるPigment買収をはじめとする基幹系のAIネイティブ化や、推論時スケーリングを前提としたAPIのエコシステム化が進み、エンタープライズのTCO構造と調達戦略の再構築が不可避となっています。</p>
+<h3>🌍 政治・地政学</h3>
+<p>地政学・政治の領域では、米中間のAIハードウェア覇権争いがサプライチェーンの合法性監査と企業トップへの直接的追及へと発展しました。Nvidia製AIチップの第三国経由の不正迂回輸出（Megaspeed問題等）を巡り、米議会公聴会や司法省による調査が本格化し、ハードウェアのシリアルナンバーやリモートアテステーションによる物理・論理トレースが義務付けられつつあります。さらに、年末にかけての中東情勢の急緊迫化と原油価格の高騰がデータセンターの電力コストを直撃するなど、マクロ政治リスクが直接的にテック企業のインフラ運用制約として跳ね返る構造が鮮明になりました。</p>
+<hr>
+<h2>🔮 来月の注目ポイント</h2>
+<ul>
+<li><strong>ハードウェア輸出管理とKYCの厳格化に伴うクラウドGPU調達の変化</strong>: シリコンレベルのトラッキングやセキュアエンクレーブ検証の導入が、海外リージョンでのインスタンス調達やマルチクラウド設計に与える実影響の観測。</li>
+<li><strong>重み空間セキュリティおよびSFT監査手法の標準化</strong>: モデル自身の自己手術やSFTによる「自信過剰エラー（PACA）」に対抗するため、エンタープライズ環境での重み署名検証やカスタム評価スイートの導入加速。</li>
+<li><strong>中東情勢およびエネルギー価格変動のインフラコストへの波及</strong>: 原油高・電力逼迫を受けたハイパースケーラーのエネルギーサーチャージ導入や、PPA（電力購入契約）コスト増がAI推論のユニットエコノミクスに及ぼす影響の評価。</li>
+</ul>
+<h2>📐 トピックの推移（日次サマリーの集計・直近 62 日）</h2>
+<h3>📈 上昇トレンド</h3>
+<ul>
+<li><strong>security</strong>: 38日で言及（前半 15 → 後半 23）</li>
+<li><strong>Google</strong>: 19日で言及（前半 7 → 後半 12）</li>
+<li><strong>diffusion</strong>: 14日で言及（前半 4 → 後半 10）</li>
+<li><strong>RAG</strong>: 11日で言及（前半 2 → 後半 9）</li>
+<li><strong>AWS</strong>: 10日で言及（前半 3 → 後半 7）</li>
+<li><strong>agentic</strong>: 9日で言及（前半 2 → 後半 7）</li>
+<li><strong>MoE</strong>: 9日で言及（前半 3 → 後半 6）</li>
+<li><strong>Hugging Face</strong>: 8日で言及（前半 2 → 後半 6）</li>
+<li><strong>attention</strong>: 7日で言及（前半 2 → 後半 5）</li>
+<li><strong>Docker</strong>: 6日で言及（前半 2 → 後半 4）</li>
+</ul>
+<h3>🆕 新規トピック</h3>
+<ul>
+<li><strong>Mistral</strong>: 7日で言及（期間の後半に初出）</li>
+<li><strong>RLHF</strong>: 3日で言及（期間の後半に初出）</li>
+<li><strong>SOTA</strong>: 3日で言及（期間の後半に初出）</li>
+<li><strong>distillation</strong>: 2日で言及（期間の後半に初出）</li>
+</ul>
+<h3>📉 下降トレンド</h3>
+<ul>
+<li><strong>IPO</strong>: 10日で言及（前半 8 → 後半 2）</li>
+</ul>
